@@ -25,6 +25,7 @@ Read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM*
 | Request a profile correction, raise a grievance, or read/publish a notice | [Employee self-service](11-employee-self-service.md) |
 | Preview, edit, issue or accept a Formalities letter | [Formalities letters](12-formalities-letter-previews.md) |
 | Enable or review duty-route tracking | [Duty-route tracking pilot](13-duty-route-tracking.md) |
+| Record or review Field Officer site visits | [Site visits](14-site-visits.md) |
 
 ## Normal setup and attendance flow
 
@@ -47,7 +48,7 @@ For example, a guard assigned to Site A, the 08:00–20:00 common shift, and Mon
 - Offline punches are provisional until the server accepts or an authorized reviewer approves them. A saved-on-phone message is not attendance confirmation.
 - Staff-reviewed documents are **not** provider-verified identity documents. Optional DigiLocker Aadhaar document matching is available in the development onboarding baseline when configured; it compares only the last four digits of the entered number. It does not verify the other eight digits. Payroll and payslips remain later work.
 - Formalities has eight supplied default styles, reusable edited versions and named Custom letters in its development baseline. Previews are marked **PREVIEW - NOT ISSUED** and stay with HR. Only current issued letters appear in the linked employee's **My letters**; clients have no letter access. Production issuance and each style's real use await HHCIL's wording, signing-authority, retention and storage approval. See [Formalities letters](12-formalities-letter-previews.md).
-- Leave requests, late-arrival review, attendance reports, profile requests, grievances and notices have development baselines. HHCIL's policy/report approval and employee/HR acceptance of the self-service flows are still needed before live use. The muster day codes and worked hours are not a paid-day or salary calculation. Regular Field Officer site visits remain pending.
+- Leave requests, late-arrival review, attendance reports, profile requests, grievances, notices and Field Officer site visits have development baselines. HHCIL's policy/report approval and employee/HR/operations acceptance are still needed before live use. The muster day codes and worked hours are not a paid-day or salary calculation.
 - Duty-route tracking is an HR-enabled development pilot, off for each employee until authorized HR enables it. It records reported points and gaps, not a verified travelled path or attendance decision. Real employee monitoring needs HHCIL's notice, access and retention approval.
 - A common shift is a time pattern; an assignment is where and when a person should work; a dated duty is the particular day's plan; a confirmed punch is attendance evidence. None alone proves the person stayed at the post throughout the shift.
 
