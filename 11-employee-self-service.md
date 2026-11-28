@@ -1,4 +1,4 @@
-# 11. Profile requests, grievances and notices
+# 11. Profile requests, nominations, grievances and notices
 
 [← Handbook](README.md) · [Field Portal guide](04-employee-field-portal.md) · [Employee records and documents](07-employee-records-and-documents.md)
 
@@ -15,6 +15,18 @@ Open **Menu → My profile → Request profile changes**. This sends a request; 
 HR may approve some fields and reject others. An approved bank change creates a new current bank-account version; older versions remain. If your record changed while HR was reviewing, HR must refresh instead of overwriting the newer value. You may **Withdraw** the undecided part of a pending request; changes already approved stay in place. If the request says **Resubmission required** after a company transfer, make a new request in your current company with appropriate documents. Pay, employment type, role and duty assignment changes are handled by staff outside this form.
 
 **HR/Admin:** Open **Profile requests** in the correct company. Search by employee name or code, choose a status, and use the page controls below the list for older requests. Select **Review** to compare the original, current and proposed value for each field. Open its supporting document if required. Approve or reject fields with the required reasons. Bank details are decided as one group. A staff member cannot approve their own request. The list is a summary; open the request only when your job requires seeing its private values. Do not copy full ID or bank numbers into comments, screenshots or support messages. A request from the employee's previous company does not move into the new company's HR queue.
+
+## Send a nomination request
+
+Open **Menu → My profile** and find **Nomination request** below your current family and nominee details. Your current approved nominees stay in effect while HR reviews a new request.
+
+1. Tap **Start nomination** or **Request nomination change**. Add each nominee, choose their relationship, and enter a share from 0.01% to 100%. You can edit or remove a nominee before sending the request. The optional Aadhaar number needs the Aadhaar holder's consent; the checkbox records your confirmation, not identity verification.
+2. Tap **Save draft**. You may save while adjusting shares, but the total must be **exactly 100%** before **Send to HR** becomes available. Save again after making changes. If two nominees already have 50% each, you may add a third: reduce the existing shares so all three add up to 100%, save, then send.
+3. Check the **Awaiting HR review** status and **Request history**. Only one draft or pending nomination can be open at a time. To cancel a pending request, tap **Withdraw request** and confirm in the dialog. This does not change your current approved nomination.
+
+HR approves or rejects the **whole proposed set**, not individual nominees. A rejection includes a reason; you can then prepare a new request. If your company changes while a request is unfinished, it shows **Resubmission required**. Start a new request for your current company's HR team. Your earlier request stays in your history.
+
+**HR/Admin:** Select the employee's original company and open **Nomination requests**. Search by employee name or code, filter by status, and tap **Review**. Compare the current names, relationships and shares with the proposed set, then check the proposed birth date, mobile and optional Aadhaar shown in the dialog. **Approve set** replaces the active nominees together; **Reject** requires a reason. Approval is blocked if the current nomination cannot be loaded or changed after submission. Refresh and review the latest record instead of approving stale information. A staff member cannot approve their own nomination. The queue does not display nominee Aadhaar numbers; open a request only when your work requires its private details.
 
 ## Raise and follow a grievance
 
@@ -44,6 +56,7 @@ Notices do not send email, SMS or push notifications in this release. Use HHCIL'
 ## If something does not work
 
 - **Request cannot be sent:** check internet, required fields and document evidence. If another profile request is pending, wait for HR or withdraw its undecided part before submitting a new one.
+- **Nomination cannot be sent:** save the latest changes and check that all nominee shares add up to exactly 100%. If the nomination page could not load, use **Refresh** while online. If another nomination is awaiting HR, wait for its decision or withdraw it before starting a new one.
 - **HR cannot approve:** the employee value or document may have changed, the evidence may have been deleted, or the request may belong to another company. Refresh and review the latest record; do not bypass the conflict.
 - **Grievance or inbox is missing:** check that your Field login is linked to your own active employee record. An unlinked Field Officer has no personal ESS inbox. Ask HR to check the account link and permissions.
 - **Notice audience changed:** HR should preview again and confirm the new count before publishing. A withdrawn notice's text cannot be restored by the employee; HR publishes a corrected replacement.
