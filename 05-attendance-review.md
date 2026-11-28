@@ -6,14 +6,22 @@ This page is for central administrators and authorized, site-granted Field Offic
 
 ## Find a site's attendance
 
-Open **Attendance review** and search for the site by name, client or city. Select it, then use the compact **date-range picker** in the attendance table to choose today, a preset range, or custom **from/to local work dates** (up to 31 days). Choose the **Offline status** filter for review records. The chosen site and work-date range apply to both tables; the status filter applies to the offline-decision table. For an overnight duty, use the date on which the shift **started**. Tables load from the server; you no longer need a separate **Load attendance** button.
+Open **Attendance review** and search for the site by name, client or city. Select it, then choose **Daily attendance**, **Day ledger**, **Late arrivals** (if authorized), **Sessions**, or **Offline punches**. Daily attendance and Day ledger each use a single work date. Sessions and Offline punches use a date range of up to 31 days; the **Offline status** filter applies only to Offline punches. For an overnight duty, use the date on which the shift **started**. The selected site applies across the tabs.
 
-The **Daily attendance** card has its own single work-date field. It shows every planned dated duty at that site, including one with no session. **No attendance recorded** means no session was saved; it is not an automatic **Absent** decision. HR may separately record approved leave or a reasoned day classification. The session table below is a separate date-range view of sessions that actually exist.
+**Daily attendance** shows planned dated duties, including those with no session. **No attendance recorded** means no session was saved; it is not an automatic **Absent** decision. **Day ledger** also shows assigned workdays where a dated duty is missing, so HR can review them. The **Sessions** tab shows only sessions that actually exist.
 
 - **Shift attendance sessions**: employee, shift, status, punch-in/out times, **Worked** duration, distances from geofence center, and policy version.
 - **Offline punch decisions**: employee, in/out event, observed and received time, reported distance/accuracy, current review status, and any previous decision reason.
 
 If the session list is empty, confirm site and date range. If the offline-decision list is empty, confirm site, date range and status filter (default **Pending review**). No record is not the same as an approved record. Client users do not decide punches. The **Worked** value is elapsed time between accepted punches; active sessions have no final duration, and breaks/payroll rules are not applied. The employee's **Attendance** tab totals completed hours for a selected month.
+
+## Restore a missing scheduled duty
+
+If a past scheduled workday appears in a muster as **Scheduled workday has no dated duty or decision**, open **Attendance review → Day ledger**. Choose the original site and the duty's work date, then find the employee. An eligible row shows **Restore scheduled duty**. Enter a factual reason of at least 10 characters and confirm. The action reconstructs the duty from the employee's historical assignment and Common Shift. It does **not** record a punch, mark the employee present, or mark them absent.
+
+Only an HR Administrator or Super Administrator with `attendance.APPROVE` and `shift.CREATE` can restore it. Field Officers and employees cannot use this repair, and staff cannot repair their own attendance. If the button is absent or the action reports a conflict, check the historical assignment, shift, leave, holiday, day decision, and any existing duty or punch evidence. Ask HR to resolve that specific conflict; do not create a second employee or invent a punch.
+
+After restoration, review the actual evidence. If both punches were missed but reliable evidence establishes the worked times, use **Daily attendance → Record attendance correction**. If the employee did not work and HR confirms absence, use **Day ledger → Mark AB** with a reason. Leave the day unresolved when the facts are unclear. An ungenerated past duty cannot be marked AB until the duty has been restored. See [Attendance reports](10-attendance-reports.md) for the report's grouped review and batch restoration option.
 
 ## Decide a provisional offline punch
 

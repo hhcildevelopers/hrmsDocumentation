@@ -59,3 +59,5 @@ Authorized central staff can choose **End** on the Assignments tab and enter a r
 ## Check the result
 
 After assigning or transferring, inspect the employee's **Assignments** history and ask them to refresh **Home** and **Shifts** on the phone. Check the expected site, local shift time and weekdays. The app shows punch-window guidance; the server decides whether a punch is allowed. A duty is a plan, not proof of attendance or a completed two-person handover.
+
+When operations has configured the daily duty refresh, upcoming duties continue to be generated even if an employee does not open the Field Portal. That refresh does not fill completed dates. If a historical scheduled workday has no dated duty, HR can review and restore it in [Attendance review → Day ledger](05-attendance-review.md#restore-a-missing-scheduled-duty); restoration alone does not record attendance.

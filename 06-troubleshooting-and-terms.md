@@ -35,13 +35,13 @@ For the meaning, likely cause, step-by-step fix, and HR/Admin action for each co
 | Grievance is due soon or overdue | The 24-hour resolution target is approaching or has passed. | Check the case history and use **Send reply** while it is open. For urgent issues, contact your supervisor directly as well. |
 | Bell is empty or a notice is missing | The inbox needs internet, the account is unlinked, or that employee was not in the saved recipient list. | Refresh the inbox online. HR checks the published notice's audience and withdrawal status. |
 | Late punch shows half-day | Company late rule requires HR approval and the arrival is pending or rejected. | Keep the original punch; HR reviews **Attendance review → Late arrivals**. Worked hours do not change. |
-| Muster has `?` or cannot finalize | A duty or leave/day decision needs review, or the selected period has not ended. | HR resolves the source day, previews again, and finalizes only after all days are clear. See [Attendance reports](10-attendance-reports.md). |
+| Muster has `?` or cannot finalize | A scheduled day may lack a dated duty, attendance or a leave/day decision; the period may also be unfinished. | Expand report issues by date and use **Review day**. HR may restore an eligible past duty in **Day ledger**, then classify or correct the day based on evidence. Preview again before finalizing. See [Attendance reports](10-attendance-reports.md). |
 
 Admin form errors appear near the field and in an alert. When asking for help, give the page, company, site, employee/shift reference, time and exact message. Never send passwords, full ID/account numbers or unnecessary personal screenshots.
 
 ## What Client Portal users can do today
 
-Sign in with the **Client Code or username** and password for the account linked to your organization. On **Site worked hours**, choose a **Work month** and press **Show**. You will see read-only completed time for the non-deleted sites belonging to **your client**, including sites added later. An authorized supervisor exception may be included and is labelled. Open attendance, pending offline punches and payroll rules are excluded. This is **not an invoice or salary calculation**. Client exports/downloads, exact employee locations and full reporting are not live in this portal.
+Sign in with the **Client Code or username** and password for the account linked to your organization. The Client Portal has scoped **Sites**, **Employees**, and **Attendance** views. Attendance shows the selected client's site duties and effective worked time, with open, pending, and manual-correction labels. These hours are **not an invoice or salary calculation**. **Musters** lists finalized site-specific reports; PDF/Excel access requires HHCIL's release approval and the backend release switch. Company-wide reports, exact employee locations, private profiles and payroll data are not available to clients.
 
 If a site is missing, contact your Hitech Group administrator. Do not ask for another client's account or a broader company view.
 
