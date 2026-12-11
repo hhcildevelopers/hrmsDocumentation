@@ -13,6 +13,7 @@ Read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM*
 | Your work | Read |
 | --- | --- |
 | Sign in, select a company, manage users or roles | [Sign-in and access](01-sign-in-and-access.md) |
+| Read company figures and open pending HR work | [Admin dashboard](15-admin-dashboard.md) |
 | Create clients, sites, geofences or employees | [Clients, sites and employees](02-clients-sites-employees.md) |
 | Set a common shift, assign duty or transfer an employee | [Common shifts and assignments](03-shift-scheduling.md) |
 | Punch on a phone or work as a Field Officer | [Field Portal](04-employee-field-portal.md) |
