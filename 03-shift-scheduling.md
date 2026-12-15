@@ -22,7 +22,7 @@ Super Administrators can edit common shifts. An HR Administrator needs explicit 
 
 ## Step 2 — Give an employee a first duty
 
-Select the employee's company in Admin, then open **Employees → View → Assignments → Assign duty**. This first assignment requires authorized HR/Super staff. Choose:
+New employee registration creates the first assignment together with the employee and login. For an older saved employee who has no assignment, select their company in Admin, then open **Employees → View → Assignments → Assign duty**. This separate first-assignment action requires authorized HR/Super staff. Choose:
 
 | Field | Example | Check before saving |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ Select the employee's company in Admin, then open **Employees → View → Assig
 | Common shift | `08:00–20:00` | The correct start and duration, including an overnight end if applicable. |
 | Working days | `Mon–Sat` | Tick every day the shift **starts**. Untick a rest day. |
 
-The employee can have only **one active primary assignment**. The assignment records the company, client, site, post, shift and effective time. You do not need to press **Generate** or **Publish** for routine duties. Ask the employee to tap **Refresh** in the Field Portal after saving, and verify their next duty there. Attendance still needs an active employee/account, a valid site geofence, a usable phone location, and a server-accepted punch.
+The employee can have only **one active primary assignment**. The assignment records the company, client, site, post, shift and effective time. You do not need to press **Generate** or **Publish** for routine duties. Ask the employee to refresh the Field Portal after saving and check the next duty. Attendance still needs an active employee/account, an enrolled phone, the correct duty window and a server-accepted enabled method. GPS needs the relevant geofence/fresh-location checks; QR and Office Wi-Fi have their separate site-proof rules. See the [Field Portal guide](04-employee-field-portal.md).
 
 For a night duty starting 20:00 on 12 October and ending 08:00 on 13 October, its **work date is 12 October** in the site's timezone. Select the weekday on which the shift **starts**, even though punch-out is next morning.
 

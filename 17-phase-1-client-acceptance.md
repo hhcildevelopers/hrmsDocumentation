@@ -1,0 +1,42 @@
+# 17. Phase 1 client acceptance
+
+[← Handbook](README.md) · [Admin dashboard](15-admin-dashboard.md) · [Client Portal](16-client-portal.md)
+
+Use the separate **HTTPS staging** service supplied by HHCIL. Its records are synthetic examples for training and acceptance, not live attendance or payroll instructions. Ask the release coordinator for the correct portal links, company, role and test account privately. Do not upload real identity documents or reuse real passwords for this round.
+
+## What to review first
+
+| Your role | Start here | Check the outcome |
+| --- | --- | --- |
+| HR / Super Administrator | Select the agreed company and open Dashboard | Figures match the company's lists; review arrows open the right pending queue. |
+| HR onboarding tester | Register Aarav Test with the supplied synthetic details and assignment | One employee, assignment and login; required fields/consent checked. Use Save Personal for profile/identity changes. |
+| HR import tester | Download the selected company's template, choose dropdowns, validate and import a small synthetic file | Row errors are understandable; no partial batch; credentials include employee names and are handed over privately. |
+| Employee / Field Officer | Check assigned duty, use an enabled punch method and review Punches | Only server-confirmed attendance counts; method/times and completed hours agree with HR. |
+| Attendance reviewer | Review a missed punch, past missing duty, leave or late arrival | Reasoned changes retain history; no automatic absence or invented GPS. |
+| Employee and HR | Send a profile change and a 60/40 nomination, then review in the HR queues | Pending changes do not replace active records; approval updates only the intended fields/set. |
+| Employee and HR | Send a test grievance, reply/resolve, publish and open a notice | Correct company/recipient, clear status/history; no promise of SMS/email/push delivery. |
+| Field Officer and HR | Submit a regular visit and a planned new-client prospect visit | Photos can be captured/reviewed, optional GPS is truthful, review/follow-up works. |
+| HR / Client | Reconcile a completed period and permitted site attendance | Reports, effective hours and current/past versus upcoming records agree; another client's records are inaccessible. |
+
+Use the corresponding handbook chapter for each form. The developer maintains the [detailed manual cases](../docs/manual-test-cases/README.md), [smoke checklist](../docs/manual-test-cases/quick-smoke-checklist.md) and [short client checklist](../docs/manual-test-cases/client-acceptance-checklist.md). These are test instructions, not evidence that the application has already passed.
+
+## Features that may need a separate test window
+
+DigiLocker needs the approved sandbox service; Office Wi-Fi needs the intended office network/backend connection; route maps need working Maps setup. Private uploads, client muster/document downloads and letter issuance also depend on deployment settings and release approval. Tracking uses an enrolled phone with the Field Portal open and visible; it cannot promise locked-phone routes.
+
+The coordinator can start core UAT while such a dependency is unavailable. Record the affected check as **Blocked**, or **Deferred** only when the owner agrees to its exclusion. Include the owner, reason, next action, retest date and client's scope acknowledgement. Do not mark it Pass. Confirm that unavailable features give safe guidance and do not expose another person's data.
+
+## What this phase does not accept
+
+- Payroll runs, payslips, automatic statutory deductions, payable-day rules, break deductions and overtime calculations. Stored salary/rate amounts are inputs and previews.
+- A separate weekly timesheet. Current employee Punches/monthly hours and HR attendance reports provide Phase 1 work-hour review.
+- Native background tracking, biometric punching, automatic exit/no-show alerts or two-person shift handover.
+- Real identity/file sharing, monitoring or legal letter wording without HHCIL's separate approvals. The original nomination “5 tables” wording still needs clarification.
+
+## Report an issue and finish the review
+
+Record the portal/page, selected company, synthetic employee or client code, steps, expected result, actual result and visible error/time. Provide a cropped screenshot when useful. Keep passwords, OTPs, full identity/bank values and private documents out of support messages. For an uncertain punch/import/save, inspect its existing result before creating another.
+
+Use **Not Run**, **Pass**, **Fail**, **Blocked** or **Deferred** for each check. A permission bypass, company/client data leak, corrupted import or incorrect attendance cannot be treated as an optional-service blocker. Stop the affected test scope and report it immediately.
+
+After fixes are retested, HR/operations, the client reviewer and release owner record the accepted scope, open defects and deferred dependencies using the [sign-off template](../docs/manual-test-cases/sign-off-template.md). Client UAT approval is followed by a separate production-readiness decision. This handbook update does not deploy the application or record a test pass.

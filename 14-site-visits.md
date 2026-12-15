@@ -1,29 +1,54 @@
-# Site visits (development feature)
+# 14. Field Officer site visits and prospects
 
-Site visits let a Field Officer record a visit to an existing site or a **prospective new client**. A prospect does not need a client or site record yet. This feature is separate from attendance: submitting a visit does not punch in or out.
+[← Handbook](README.md) · [Field Portal](04-employee-field-portal.md)
+
+A Field Officer can record a **regular visit** to an authorized site or a **planned visit** linked to a one-time plan. Either may involve a prospect for a new client: a prospect does not need an existing client or site. Visits do not punch in/out or prove a travelled route.
+
+## Prepare a prospect for a new client
+
+In **Site visits**, add a prospect in the correct company and enter the intended visit location.
+
+| Field | Training example | What to check |
+| --- | --- | --- |
+| Prospect name | `UAT New Facilities Prospect` | Required, 3–180 characters. |
+| Visit address | `UAT Office, Test Road 12` | Required, 8–500 characters; enough detail to find the location. |
+| City / State | `Surat` / `Gujarat` | Both required, 3–100 characters; a two-letter state abbreviation is too short. |
+| Contact name / phone / email | `UAT Contact`; optional approved test contact | Optional; a supplied email must be valid. Leave unknown details blank. |
+
+Correct field messages before saving. If a prospect is missing, check the company and whether it was merged or converted before creating another.
 
 ## Field Officer: record a regular visit
 
-1. In the Field Portal, open **Site visits** and choose **Regular visit**.
-2. Select a site you are allowed to visit, or select an active prospect in your company. If the new client is not listed, create a prospect first with its name and visit address.
-3. Enter the purpose and what happened at the visit. Add one to three JPG or PNG photos, each no larger than 5 MB.
-4. You may include your current GPS location. It is optional evidence; it is not an attendance punch or proof of a full route.
-5. Stay online and select **Submit visit**. Wait for the saved confirmation. The system records its own receipt time.
+1. Open **Menu → Site visits → Regular visit** while online.
+2. Select a granted site or an active company prospect. No client record is required for a prospect visit.
+3. Enter **Purpose**, such as `UAT routine gate review`, and **Notes**, such as `UAT supervisor reviewed the synthetic duty register`. Purpose is 3–250 characters and notes 3–5,000.
+4. Choose **Take photo** to use the phone camera or a supported webcam. Allow camera access, capture and check the thumbnail. Use Retake or Remove to correct it. **Choose existing photo** is available as a fallback. Include **1–3 JPG/PNG photos**, no more than **5 MB each**.
+5. Include current GPS if appropriate. Location is optional: retry or submit without it if unavailable. Do not substitute the site's center or an invented location.
+6. Select **Submit visit** and wait for confirmation. The actual time comes from the server. If the response is lost, check the saved list before retrying.
 
-## Planned visits
+Camera capture requires HTTPS, browser permission and an available camera. After capture, cancellation or leaving the form, the camera stops. Use approved training photos for acceptance; a photo alone is not attendance proof.
 
-HR can assign a one-time visit to a Field Officer. A Field Officer can also plan their own visit. Select the existing site or prospect, purpose and start/end window. An overdue plan stays visible. If the visit happens early or late, submit the real visit; the system keeps the actual time. Select the plan when completing it so HR can see that it was done.
+## Plan and complete a visit
 
-## HR review and follow-up
+HR can assign a one-time visit to an authorized Field Officer; an officer can also plan their own visit. Select a site or prospect, purpose and start/end window. Check the local date/time; end must follow start.
 
-HR opens **Site visits** in the selected company to see visits, plans and prospects. HR can mark a visit reviewed or request more information with a reason. A Field Officer sees the follow-up request under their visit and can reply with text and optional photos. HR can link a prospect to a created client and optional site, or merge duplicate prospects. Earlier visit records remain in the original company.
+Open the plan when completing it so the actual visit links to it. Submit the real visit even if early or late; actual time and the timing difference stay visible. An overdue plan stays listed. Use a reasoned **Reschedule** or **Cancel** when plans change; history is kept. A plan alone is not a completed visit, and regular visits do not automatically create a recurring schedule.
 
-## If something does not work
+## HR: review, map and follow-up
 
-- **The site is missing:** Ask HR to check your company and operations site grant.
-- **The prospect is missing:** Create it in the selected company, or ask HR to check whether it was merged or converted.
-- **Photos are rejected:** Use 1–3 JPG/PNG photos, each up to 5 MB.
-- **Offline or submission failed:** Reconnect and retry. Check the saved visit list before submitting again.
-- **Location is unavailable:** You can submit without GPS. Visit photos, notes and server receipt time are still required.
+Open **Site visits** in the selected company and choose **Visits**, **Planned visits** or **Prospects**. Use search, status/available filters and page controls. Open a visit to inspect purpose, notes, actual time, photos and linked plan.
 
-Only authorized HR and the submitting Field Officer can read these visit records and private photos. Clients cannot view them. The current evidence retention setting is visible to HR in Admin Configuration; the default is 365 days. This is a development baseline awaiting HHCIL acceptance.
+When reported GPS exists, **Open in Google Maps** opens that point in a new tab and shares its coordinates with Google. It is the phone's report, not the site's configured center; check accuracy. The action is absent without GPS, while photos and notes remain available.
+
+Mark the visit reviewed or request follow-up with a clear reason. The submitting officer can respond with text and optional photos using the same capture controls. Earlier evidence and decisions remain. HR can merge duplicates or link a prospect to an already-created client and optional site in the same company without rewriting old visits.
+
+## Recover from a problem
+
+- **Site missing:** HR checks company, active site and operations grant.
+- **Validation error:** correct the highlighted field; use a full state name, useful address, valid optional email and permitted photos.
+- **Camera denied/unavailable:** allow the official portal in browser settings or use Choose existing photo.
+- **Location unavailable:** retry or submit without GPS; required notes/photos still apply.
+- **Offline or uncertain save:** reconnect and check the saved list before retrying. Visits do not join the offline attendance queue.
+- **Record changed:** refresh before editing rather than overwriting a newer plan, prospect or review.
+
+Only authorized staff and the submitting officer can access permitted records/photos; clients have no access. Historical visits stay with the original company. Evidence retention defaults to 365 days, is visible to authorized administrators and depends on the operations retention procedure. HHCIL acceptance is required before real visits/photos are used.

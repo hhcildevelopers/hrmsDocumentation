@@ -20,7 +20,9 @@ For the meaning, likely cause, step-by-step fix, and HR/Admin action for each co
 | “This shift can no longer be punched” | Duty date and closed window, especially for overnight work. | Contact the supervisor; do not punch an older duty. |
 | GPS accuracy too low | The phone's uncertainty exceeds site policy. | Move safely to an open area **within the site** and request a fresh fix. |
 | Outside geofence near the edge | Site pin/radius and distance **plus GPS accuracy**. | Move farther inside. If setup is wrong, HR reviews a new policy version and tests it on site. |
-| Map or search unavailable | Internet and map service. | Admin may enter **verified** coordinates manually. The map is guidance; a fresh GPS fix is still needed to punch. |
+| Map or search unavailable | Internet and map service. | Admin may enter **verified** geofence coordinates manually. GPS punching still needs a fresh valid fix; another enabled method uses its own proof rules. For route review, use the point list while IT checks Maps. |
+| Wi-Fi changes do not take effect | The panel shows **Unsaved**, or the switch is still off. | Check gateway/network fields and the switch, then select **Save attendance settings**. Detection fills a field but does not save it. |
+| Public IP cannot be detected | HRMS cannot see a usable public address through this connection. | Do not enter a local router address. Ask IT for the site's public gateway and test on the intended office/staging network; keep another usable method enabled. |
 | Punch saved but not confirmed | **Punches** shows waiting, checking, review or rejection. | Reconnect, sync/check the existing result, then contact a supervisor if needed. Do not keep sending new punches. |
 | “Use this phone for attendance” | Another phone is currently selected. | Sync old-phone evidence if possible, then switch explicitly on this phone. Server history remains readable. |
 | “This browser was used for attendance before” | Its saved browser ID was registered earlier, possibly for a different employee or an earlier phone enrollment. | Do not clear unsynced punches. Use a separate persistent browser profile or phone; ask HR if this is your normal device. See the [phone-registration guide](08-common-errors-and-solutions.md#this-browser-was-used-for-attendance-before). |
@@ -44,6 +46,8 @@ Admin form errors appear near the field and in an alert. When asking for help, g
 Sign in with the **Client Code or username** and password for the account linked to your organization. The Client Portal has scoped **Sites**, **Employees**, and **Attendance** views. Attendance shows the selected client's site duties and effective worked time, with open, pending, and manual-correction labels. These hours are **not an invoice or salary calculation**. **Musters** lists finalized site-specific reports; PDF/Excel access requires HHCIL's release approval and the backend release switch. Company-wide reports, exact employee locations, private profiles and payroll data are not available to clients.
 
 If a site is missing, contact your Hitech Group administrator. Do not ask for another client's account or a broader company view.
+
+The Client Portal also offers eligible current staff-reviewed employee **Documents** when that release is enabled. It does not provide the private HR profile, salary, routes or issued letters. See the [Client Portal guide](16-client-portal.md) for shared search/filter controls and Current & past / Upcoming attendance views.
 
 ## Terms used in the HRMS
 

@@ -6,11 +6,17 @@ Duty-route tracking records **reported phone locations** during an open attendan
 
 ## HR: turn tracking on or off
 
-In the Admin Portal, select the correct company and open **Employees → employee details → Tracking**. Switch **Track this employee during active duty** on or off, then choose **Save tracking setting**. The change takes effect immediately. A staff member needs the Tracking permission to view routes and the separate update permission to change the switch. Only authorized HR Administrators and Super Administrators can use these actions; Field Officers and clients cannot review other employees' routes.
+In Admin, select the correct company and open **Employees → employee details → Tracking**. Change **Track during active duty**, then choose **Save setting**. **Saved: On** or **Saved: Off** confirms the stored state; moving the switch alone does not save it. A saved change takes effect immediately for an open duty, without recreating earlier points. If another edit changed the setting, refresh and review before saving again. Only HR/Super staff with the relevant view/update permissions can use these actions; Field Officers and clients cannot review other employees' routes.
 
-For a company-wide review, open **Duty tracking** in the Admin sidebar. Choose a duty month, optionally search by employee name or code, then choose **Routes** for an employee. Open **View** beside a duty to see its map and point list. The selected company controls which duties appear. A transfer does not move an old duty's route to the new company: review that duty under its original company. You can also review an employee's duties directly on their **Tracking** tab.
+For a company-wide review, open **Duty tracking** in the Admin sidebar. Choose **Duty month**, search by employee name or code, and select **Routes**. Under **Duties**, use **Punch-in date** to find a specific day within that month; clear it to return to the month's list. Use Previous/Next duty-page controls when needed and select the duty by its site and in/out times. Choose **Change employee** to return to the employee list.
 
-The point list shows when each position was observed, whether it arrived later, the phone's reported accuracy, and coordinates. The map joins successive reported points with straight lines and leaves long gaps visible. **No points** means there is no route to open for that duty. If more than 500 points exist, only the first 500 are shown; **Last displayed** is then the last point on screen, not necessarily the last point recorded. If the map does not load, use the point list. Do not infer a route from a punch-in and punch-out location alone.
+On desktop the selected route appears beside the duty list; expand **Reported points** to inspect timestamps and accuracy. On phones use the **Duties**, **Map** and **Points** tabs. **Refresh tracking** reloads the selected scope. You can also review duties on the employee's **Tracking** tab.
+
+The selected company controls historical duty access. A transfer does not move an old route to the new company: review it under its original company. The tracking switch is available for the employee's current company; an old-company historical review does not let HR change the current setting.
+
+The route summary shows reported point count, gaps and **Last observed**. The point list includes observation time, server receipt time, estimated accuracy and coordinates; **Delayed** means upload happened after observation. Map lines connect reports only and break across long gaps. **S/E** mark the first/last reported positions, and circles show estimated accuracy. **No tracking record** or **No reported locations** does not mean the employee was absent; punch times can still be present.
+
+If more than 500 points exist, only the first 500 are shown; **Last shown** is then the last displayed point, not necessarily the last recorded one. If **Map is unavailable** appears, use **Reported points** or the phone's **Points** tab and ask IT to check Maps access and billing. Do not infer a travelled route from punch-in/out locations alone.
 
 ## Employee: what happens on the phone
 

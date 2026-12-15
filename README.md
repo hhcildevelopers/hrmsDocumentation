@@ -2,6 +2,8 @@
 
 This handbook explains what the HRMS currently does, in everyday language. It is for Super Administrators, HR Administrators, Field Officers, employees, attendance reviewers, and Client Portal users. Screens and buttons depend on your access; if you cannot see an action, ask your administrator rather than using someone else's account.
 
+**Reviewed against the current implementation: 15 December 2026.** For the first client acceptance round, use the separate HTTPS staging service and synthetic training records supplied by HHCIL. A feature appearing in this handbook does not mean its integration has been configured or accepted for real use. Start with [Phase 1 client acceptance](17-phase-1-client-acceptance.md).
+
 > All people, dates, codes, addresses, and coordinates below are **training examples**. Confirm real employee and site details before saving them.
 
 ## Dates and times on screen
@@ -12,6 +14,7 @@ Read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM*
 
 | Your work | Read |
 | --- | --- |
+| Begin Phase 1 client acceptance and report a problem | [Client acceptance guide](17-phase-1-client-acceptance.md) |
 | Sign in, select a company, manage users or roles | [Sign-in and access](01-sign-in-and-access.md) |
 | Read company figures and open pending HR work | [Admin dashboard](15-admin-dashboard.md) |
 | Use the Client Portal, review site hours and current/upcoming duties | [Client Portal](16-client-portal.md) |
@@ -35,7 +38,7 @@ Read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM*
 2. In the selected company, HR creates the client and site, adds a post if needed, and confirms the site's GPS duty point and geofence. A client's site belongs to that one company.
 3. HR or an authorized Field Officer chooses Manual or optional DigiLocker registration, then enters an Auto or Manual Employee Code, active Department/Designation/Employment Type, the site, common shift and working weekdays. Both registration choices require the employee's Aadhaar number and collection consent; DigiLocker needs separate verification consent. The final save creates the employee, first duty assignment and Employee-only login together. Share the one-time password privately. Older saved employees can still use the separate account-link action.
 4. An authorized administrator uses **Common → Shifts** and the other Common masters for group-wide options. The system creates dated duties automatically from each assignment. No routine roster generation or publication is needed.
-5. The employee checks the correct duty in the Field Portal and punches with a fresh GPS reading. Ordinary site staff must pass the site's geofence; employees marked Field Officer can punch remotely under the current attendance rules. They check **Punches** for the server result. A permitted Field Officer or HR Administrator can transfer an employee, subject to their grants.
+5. The employee checks the correct duty in the Field Portal and chooses an enabled **GPS, Site QR or Office Wi-Fi** method. GPS needs a fresh valid fix; Site QR also needs site GPS or the configured office network; Wi-Fi uses the public address seen by HRMS. Employees marked Field Officer keep their separate remote GPS rule. Every method still checks the duty window and enrolled phone. Check **Punches** for the server result. A permitted Field Officer or HR Administrator can transfer an employee, subject to their grants.
 6. An authorized reviewer uses **Attendance review** for offline punches, exceptional punch-outs, immediate reasoned corrections, daily decisions and late arrivals. **Day ledger** also shows assigned past workdays missing a dated duty; authorized HR can restore an eligible duty, then review the evidence before recording attendance or absence. Effective in/out time appears as worked hours, with manual time clearly labelled; it is **not** a payroll calculation.
 7. For eligible employees, HR applies an approved company leave policy and opens each leave-year balance. The employee then requests leave in the Field Portal, and HR decides it in **Leave requests**. HR may preview and finalize a company-scoped muster in **Reports → Attendance** after unresolved days are reconciled.
 8. A linked employee can ask HR to correct personal details, submit a nomination for review, send a grievance, and read notices from the Field Portal. HR reviews **Profile requests**, **Nomination requests**, and **Grievance desk** in the selected company and publishes messages under **Notices**.
@@ -48,6 +51,7 @@ For example, a guard assigned to Site A, the 08:00–20:00 common shift, and Mon
 - The Admin Portal is company-aware. Super Administrators can work across active companies; other staff need a company grant. The Client Portal shows scoped Sites, Employees and Attendance for its linked client. Its site-specific finalized muster downloads remain gated on HHCIL's release approval.
 - The Field Portal is a mobile-friendly **web app**, not a native Android/iOS app yet. It requests location for GPS checks and punches. If HR enables the separate duty-route pilot for an employee, it also samples locations during an open duty while the page is visible. Locked-phone/background tracking, geofence-exit alerts, automated no-show alerts, and two-person shift handover are **not live**. See [Duty-route tracking](13-duty-route-tracking.md).
 - Offline punches are provisional until the server accepts or an authorized reviewer approves them. A saved-on-phone message is not attendance confirmation.
+- Use **Punches** for daily employee records and monthly completed hours, and **Reports → Attendance** for HR's period review. A separate weekly timesheet is deferred for this phase. Break deductions, overtime calculations, payroll and payslips are not calculated by these attendance totals.
 - Staff-reviewed documents are **not** provider-verified identity documents. Optional DigiLocker Aadhaar document matching is available in the development onboarding baseline when configured; it compares only the last four digits of the entered number. It does not verify the other eight digits. Payroll and payslips remain later work.
 - Formalities has eight supplied default styles, reusable edited versions and named Custom letters in its development baseline. Previews are marked **PREVIEW - NOT ISSUED** and stay with HR. Only current issued letters appear in the linked employee's **My letters**; clients have no letter access. Production issuance and each style's real use await HHCIL's wording, signing-authority, retention and storage approval. See [Formalities letters](12-formalities-letter-previews.md).
 - Leave requests, late-arrival review, attendance reports, profile requests, employee nomination requests, grievances, notices and Field Officer site visits have development baselines. HHCIL's policy/report approval and employee/HR/operations acceptance are still needed before live use. The muster day codes and worked hours are not a paid-day or salary calculation.
@@ -57,3 +61,6 @@ For example, a guard assigned to Site A, the 08:00–20:00 common shift, and Mon
 ## Before a real-site pilot
 
 Have an Hitech Group owner approve each company's access, employee setup, site address, duty-point pin, radius, GPS accuracy, timezone, shift hours, working days, and offline-review procedure. Test punch-in and punch-out on a real phone at the actual duty point. Do not rely on a map search result or desktop location alone. HR/legal must approve leave and late rules, and HR/operations must accept the muster layout and day-code decisions before those features are used for real records. HHCIL should also review the handbook's role names, support contacts, and Hindi wording before sharing it with end users.
+
+
+For staging acceptance, HHCIL may begin the core workflows while an optional service is unavailable. Record its checks as **Blocked** or an explicitly agreed **Deferred** item, with an owner and retest date; do not mark them passed. Payroll development follows the agreed later phase. See the [client acceptance guide](17-phase-1-client-acceptance.md) for the review order and release boundaries.

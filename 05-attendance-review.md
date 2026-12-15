@@ -6,14 +6,16 @@ This page is for central administrators and authorized, site-granted Field Offic
 
 ## Find a site's attendance
 
-Open **Attendance review** and search for the site by name, client or city. Select it, then choose **Daily attendance**, **Day ledger**, **Late arrivals** (if authorized), **Sessions**, or **Offline punches**. Daily attendance and Day ledger each use a single work date. Sessions and Offline punches use a date range of up to 31 days; the **Offline status** filter applies only to Offline punches. For an overnight duty, use the date on which the shift **started**. The selected site applies across the tabs.
+Open **Attendance review** and search for the site by name, client or city. Select it, then choose **Daily attendance**, **Day ledger**, **Late arrivals** (if authorized), **Sessions**, or **Offline punches**. Daily attendance and Day ledger each use a single work date. Sessions normally uses a date range of up to 31 days; **Open sessions · all dates** lets you review older sessions still awaiting closure. Offline punches uses the bounded date range, and **Offline status** applies only to that tab. For overnight duty, use the shift's **start date**. The selected site applies across tabs.
 
 **Daily attendance** shows planned dated duties, including those with no session. **No attendance recorded** means no session was saved; it is not an automatic **Absent** decision. **Day ledger** also shows assigned workdays where a dated duty is missing, so HR can review them. The **Sessions** tab shows only sessions that actually exist.
 
-- **Shift attendance sessions**: employee, shift, status, punch-in/out times, **Worked** duration, distances from geofence center, and policy version.
+- **Shift attendance sessions**: employee, shift, status, effective punch-in/out times, **Worked** duration and available method/evidence details. GPS evidence can include distance and policy version; office-network punches have no GPS position or distance.
 - **Offline punch decisions**: employee, in/out event, observed and received time, reported distance/accuracy, current review status, and any previous decision reason.
 
 If the session list is empty, confirm site and date range. If the offline-decision list is empty, confirm site, date range and status filter (default **Pending review**). No record is not the same as an approved record. Client users do not decide punches. The **Worked** value is elapsed time between accepted punches; active sessions have no final duration, and breaks/payroll rules are not applied. The employee's **Attendance** tab totals completed hours for a selected month.
+
+Read each punch's actual proof label: GPS, QR, office network, remote Field Officer evidence or manual/exception time. A completed non-manual session is not automatically GPS-verified. Route points and map lines are a separate review aid and cannot replace a missing punch or justify inventing a location.
 
 ## Restore a missing scheduled duty
 

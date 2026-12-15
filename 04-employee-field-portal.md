@@ -23,7 +23,7 @@ Open **Menu → Register employee** while online and choose the company where yo
 
 Read the site name, post, address, and start time. Tap **Check my location** only when you want a fresh check. The phone asks for location permission. The screen then shows approximate GPS accuracy, straight-line distance to the site center, and whether the reading appears inside the configured boundary. The map can show directions after this check, but it does **not** draw the geofence circle. Showing directions sends the checked position to Google Maps. If the map is unavailable, the duty card and punch button can still work.
 
-**A good location preview is not attendance.** When you tap **Punch in** or **Punch out**, the app requests a **new** GPS reading and waits for the server's decision. Do not walk away just because Check my location looked good.
+**A good location preview is not attendance.** A GPS punch requests a **new** reading and waits for the server's decision. QR also needs site GPS or the configured network; Office Wi-Fi uses the public IP seen by HRMS and does not require an invented GPS position. Do not walk away just because Check my location looked good; wait for the selected method's server confirmation.
 
 ## Punch in and punch out
 
@@ -35,6 +35,8 @@ Choose one of the methods shown on the duty card. **GPS** requests a fresh locat
 4. If your punch-out window has closed, tell your supervisor. An authorized person may record an **exception punch-out** with your verified **actual departure date/time** and a reason. It is marked as an exception, not a GPS-confirmed punch-out.
 
 Completed duties show **worked hours**, calculated from accepted punch-in to punch-out. An open duty has no final total. These hours do not subtract breaks or apply payroll rules.
+
+Use **Punches → Attendance month → Show history** to review daily records and the month's completed hours. Phase 1 uses this history and HR's attendance reports; there is no separate weekly-timesheet submission. A QR or office-network record is not labelled GPS-verified. Enabled methods and the current QR version are checked again at punch-out, so ask your supervisor if the options changed during your duty.
 
 If HR has marked you as an **internal employee** and you arrive after the company's configured grace period, the app asks **You are late** and requires a reason of at least 10 characters. Submit a truthful reason; the punch can still be accepted. If you exceed the company's monthly count or per-arrival duration, the completed day is provisionally **half-day** until HR approves your late arrival. Rejection keeps the half-day mark. HR's decision does not change your original punch times or worked hours. An offline punch still needs the normal staff review. Contact HR if the reason or status appears wrong; do not submit another punch to replace it.
 
@@ -48,7 +50,7 @@ Sign in normally. You can still see your dated duties, confirmed attendance, and
 
 Before you tap **Use this phone for attendance**, sync any punches saved only on the old phone. They do not move to the new phone. Signing in on the old phone ends your login on this one, so return and sign in here afterward. If the old phone is lost or its saved punch cannot be recovered, tell your supervisor and provide the shift and approximate time; do not claim the missing punch was confirmed. If your change limit is reached, ask HR to review and reset your used count with a reason. A reset does not itself switch phones.
 
-You may switch during an active duty. The server keeps the same attendance session, but you must still obtain a new GPS fix at the site for punch-out. The previous phone stops being eligible for further punches and cannot send its unsynced evidence after the switch. This web-browser phone identifier is an operational control, not proof of who physically held the phone.
+You may switch during an active duty. The server keeps the same attendance session, but the new phone must meet the selected punch-out method's rules: a fresh valid fix for GPS, the current QR with its supporting proof, or the enabled office gateway match. The previous phone cannot make further punches or send its unsynced evidence after the switch. This browser identifier is an operational control, not proof of who physically held the phone.
 
 ## If your assignment changes
 
