@@ -52,6 +52,14 @@ If the employee **is already punched in at Site A**, the transfer is **pending**
 
 Example reason: `Client requested night coverage at the west gate from today's next duty.` A reason such as `change` is too vague for later review, even if the form accepts it. Coordinate a mid-shift transfer with the site supervisor; this software does not confirm a physical handover.
 
+## Move an unassigned employee to another company
+
+If the employee has **no active assignment**, a Super Administrator can select the current company and open **Employees → employee → Assignments → Transfer company**. Choose another active company and enter a meaningful reason of 10–255 characters, for example `Moving employee to the B office team`. Confirm with **Transfer employee**. Cancel closes the dialog without making a change. If no other company is offered, activate the destination company and refresh first.
+
+This action changes the company only. The page switches to the destination company; open **Assignments → Assign duty** to select its site and Common Shift. Open attendance or outstanding roster shifts must be resolved first. If the employee has a linked Field Officer account, grant that officer destination-company access first. Errors appear in the dialog and do not complete a partial transfer. HR and Field Officers cannot use this company-only action.
+
+The employee code stays the same and existing login sessions end. Historical attendance stays under the original company/site: select that company and the earlier dates in **Attendance review** or **Reports**. Opening the employee's current profile with the original company selected shows **Employee not found**; select the destination company to open it. An employee who already has an assignment should use **Transfer / change shift** as described above.
+
 ## If the employee will stop working at the site
 
 Authorized central staff can choose **End** on the Assignments tab and enter a reason. This ends the current assignment and cancels affected unstarted future duties. It does **not** create a new assignment. If the employee is moving elsewhere, normally use **Transfer / change shift** instead so there is one continuous audit trail. Check any open attendance session first.
