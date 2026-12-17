@@ -32,6 +32,8 @@ Approval rechecks the active policy, employee assignment, working days, holidays
 
 For an approval made in error, choose **Revoke** and enter the reason. Revocation refunds the charged days and removes the approved-leave day code; check any attendance report already saved for those dates and reopen/regenerate it if needed. The original request and decision history remain visible.
 
+Approved chargeable work dates also show **On approved leave · CL/SL/PL** in the employee's Home and Shifts screens. Punch-in and location controls are hidden for the covered unstarted duty. If the employee needs to return to work, revoke the approval with a reason and ask them to reconnect and refresh. An already active session keeps its punch-out flow; leave approval normally rejects conflicting attendance. Do not cancel or recreate the dated duty simply to remove a punch button.
+
 After a cross-company transfer, earlier approved days remain with the old company. Future requests need the destination HR team to review the new company's policy, calendar and balance. A future approval is not carried forward as an automatic approval. Check the transferred request in **Awaiting HR / Transfer review** before deciding it.
 
 ## Late arrival is a separate HR decision
