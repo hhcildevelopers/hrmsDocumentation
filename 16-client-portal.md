@@ -2,9 +2,9 @@
 
 [← Handbook](README.md)
 
-The Client Portal is read-only and shows records belonging to the client linked to your login. Its menu contains **Overview, Attendance, Sites, Employees, Musters, and Documents**. Permissions and release settings control availability.
+The Client Portal is read-only and shows records belonging to the client linked to your login. Its navigation bar contains **Overview, Sites, Employees, Attendance, Musters, and Documents**. Permissions and release settings control availability.
 
-On a desktop, use the sidebar. The menu button collapses it to icons or expands the labels. On tablets and phones, the same button opens the menu drawer; selecting a page closes it. Use the account menu to sign out.
+On a desktop, the six sections appear in the top navigation bar alongside your account menu on the right. On tablets and phones, the same tabs appear in a scrollable strip below the header so you can swipe or tap between pages. Use the account menu to sign out.
 
 ## Finding records
 
@@ -21,9 +21,9 @@ Searches and filters cover all matching records, including later pages. Document
 
 ## Overview
 
-Choose a work month and select **Show**. Review completed recorded hours, completed sessions, active sites, and each site's contribution to the hours total. **Recording source** separates non-manual sessions from sessions containing an authorized manual correction. Non-manual does not necessarily mean GPS: QR and office-network punching are also supported.
+Choose a **Work month** and select **Show** (or **Musters** to jump directly to downloadable muster reports). The summary card shows **Total Completed Time**, **Completed Sessions**, **Active Sites**, and the **Verification Mix** bar separating GPS/QR/network-verified sessions from authorized manual corrections.
 
-Select **View site attendance** to open that site for the month shown in the summary. Hours exclude open sessions and unconfirmed punches. They do not calculate breaks, overtime or salary.
+Below the summary, each site card shows its status, city, completed hours, percentage share of total hours, completed session count, and any manual-correction count. Select **View site attendance** on any site card to open **Attendance** pre-filtered for that site. Hours exclude open sessions and unconfirmed punches. They do not calculate breaks, overtime or salary.
 
 ## Attendance
 
