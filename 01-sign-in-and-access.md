@@ -14,6 +14,14 @@ These are separate entry points. A valid Employee Code does not let someone sign
 
 If you receive a temporary password, sign in and complete **Create a secure password** first. Use at least 12 characters with uppercase and lowercase letters, a number, and a symbol. Do not include your username or reuse the temporary password. Never share either password or send it in a chat group. An account has one active login session: signing in on another browser or phone can end the earlier session. After repeated failed attempts, stop guessing and contact an administrator.
 
+## Keep me signed in on the Field Portal
+
+You’ll find **Keep me signed in** below the password field. It is checked by default in the Android app and unchecked in a browser. On your own device, leave it checked to reopen the portal without entering your password again while your session is valid. The setting controls your session. Your browser or Android password manager handles password autofill separately.
+
+On a shared Android phone, uncheck it. Your session can renew while you’re using the app, including during a duty. Once Android ends the app process or you restart the phone, you’ll need to sign in again.
+
+On a shared browser, leave it unchecked and use **Menu → Sign out** while connected when you finish. Some browsers restore the last session when they reopen. If your session expires or an administrator ends it, sign in again.
+
 ## Choose a company and switch safely
 
 After password change, Admin staff and Field Officers who have company access choose a company on **Select a company**. The Admin Portal's company switcher is near the top-right avatar; a multi-company Field Officer can switch in **Menu**. Switch before creating or reviewing records. For example, a client created while **Hitech Human Capital Pvt Ltd** is selected belongs to that company, not Hitech Human Capital (India) Ltd.
