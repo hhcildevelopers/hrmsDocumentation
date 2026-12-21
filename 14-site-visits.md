@@ -26,7 +26,7 @@ Correct field messages before saving. If a prospect is missing, check the compan
 5. Include current GPS if appropriate. Location is optional: retry or submit without it if unavailable. Do not substitute the site's center or an invented location.
 6. Select **Submit visit** and wait for confirmation. The actual time comes from the server. If the response is lost, check the saved list before retrying.
 
-Camera capture requires HTTPS, browser permission and an available camera. After capture, cancellation or leaving the form, the camera stops. Use approved training photos for acceptance; a photo alone is not attendance proof.
+The browser needs the official HTTPS portal and camera permission. The Hitech HRMS Android pilot opens the phone's camera and returns the photo to the visit draft. Check the thumbnail before submitting. If Android closed the app and the draft was lost, reopen the visit and take the photo again. Use approved synthetic photos for acceptance.
 
 ## Plan and complete a visit
 
@@ -46,7 +46,7 @@ Mark the visit reviewed or request follow-up with a clear reason. The submitting
 
 - **Site missing:** HR checks company, active site and operations grant.
 - **Validation error:** correct the highlighted field; use a full state name, useful address, valid optional email and permitted photos.
-- **Camera denied/unavailable:** allow the official portal in browser settings or use Choose existing photo.
+- **Camera denied/unavailable:** check camera permission for the official portal in your browser or for Hitech HRMS in Android settings. You can also use **Choose existing photo**.
 - **Location unavailable:** retry or submit without GPS; required notes/photos still apply.
 - **Offline or uncertain save:** reconnect and check the saved list before retrying. Visits do not join the offline attendance queue.
 - **Record changed:** refresh before editing rather than overwriting a newer plan, prospect or review.

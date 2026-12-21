@@ -6,7 +6,7 @@ Duty-route tracking records **reported phone locations** during an open attendan
 
 ## HR: turn tracking on or off
 
-In Admin, select the correct company and open **Employees → employee details → Tracking**. Change **Track during active duty**, then choose **Save setting**. **Saved: On** or **Saved: Off** confirms the stored state; moving the switch alone does not save it. A saved change takes effect immediately for an open duty, without recreating earlier points. If another edit changed the setting, refresh and review before saving again. Only HR/Super staff with the relevant view/update permissions can use these actions; Field Officers and clients cannot review other employees' routes.
+In Admin, select the correct company and open **Employees → employee details → Tracking**. Change **Track during active duty**, then choose **Save setting**. **Saved: On** or **Saved: Off** confirms the stored state. The phone picks up the change the next time it checks the current duty with the server. If another edit changed the setting, refresh and review before saving again. Viewing routes and changing the setting require their respective HR or Super Administrator permissions.
 
 For a company-wide review, open **Duty tracking** in the Admin sidebar. Choose **Duty month**, search by employee name or code, and select **Routes**. Under **Duties**, use **Punch-in date** to find a specific day within that month; clear it to return to the month's list. Use Previous/Next duty-page controls when needed and select the duty by its site and in/out times. Choose **Change employee** to return to the employee list.
 
@@ -20,18 +20,28 @@ If more than 500 points exist, only the first 500 are shown; **Last shown** is t
 
 ## Employee: what happens on the phone
 
-After the server accepts your **Punch in**, the Field Portal checks whether HR enabled tracking for you. If it is enabled and this is your enrolled attendance phone, the Home screen shows a duty-tracking indicator. Allow location access to supply route points. The page takes a reading when tracking starts or resumes, then uses the site's reporting interval, normally **5–20 minutes**. **Last point** shows the last accepted upload, not a promise that the phone is continuously reporting.
+### Hitech HRMS Android pilot
 
-Keep the Field Portal page open and visible during the duty if you are taking part in this pilot. Tracking pauses when the tab is hidden or the phone locks. It resumes by checking your current duty and setting when the page becomes visible again. It stops after punch-out, an approved exception or correction that closes the session, HR switching tracking off, sign-out, or the existing deadline six hours after the scheduled shift end. Your own portal shows tracking status, but does not have a route-history screen in this pilot.
+1. Use your enrolled attendance phone. Once your punch-in is confirmed on the first eligible duty, select **Set up tracking** on **Home**, read the notice and choose **Continue**. Allow precise location and notifications when requested.
+2. Once set up, keep the app open through punch-in so it can start tracking automatically. **Duty tracking active, including with the screen locked** and the ongoing Android notification show that tracking is running. **Last accepted point** is the time of the most recent location accepted by HRMS.
+3. Confirm punch-out to stop tracking. A saved offline punch-out stops tracking on the phone while the punch awaits confirmation or HR review. If the punch-out is rejected and the duty is still open, reopen the app and select **Resume tracking** if shown.
 
-If GPS permission is denied, the reading is too inaccurate, or the phone cannot get a position, the route will have a gap. **This does not cancel an otherwise valid punch.** Punching still follows the selected site's normal attendance method and rules. Do not submit extra punches to fill a tracking gap; tell your supervisor if the gap matters for an operational review.
+If the app shows **Waiting for an accurate location**, turn on location and move to a safe spot with a clearer signal. If setup is required, check the app's location and notification permissions. If Android interrupts an eligible open duty, reopen the app and follow **Resume tracking** or **Retry** when offered. Your accepted punch remains recorded while you fix tracking. A saved offline punch-in can start tracking only after the server confirms an open duty and the app is open again.
 
-If the connection drops while the page stays open, the phone can hold a small, temporary queue of at most **50 points for up to 15 minutes** and retry when connected. A delayed point shows its observation and receipt times. Older or unverifiable points are discarded. Phone storage can be lost, so a missing point cannot be recreated later or treated as proof of attendance. This pilot does not run reliable tracking in the background or while the phone is locked.
+### Field Portal in a browser
+
+Keep the page open and visible while on duty and allow location for the official site. The browser samples at the site's reporting interval, usually **5–20 minutes**. It pauses when the page is hidden or the phone is locked, then checks the open duty when the page is visible again. **Last point** shows the last accepted upload.
+
+### Connection loss and duty closure
+
+The phone can temporarily keep up to **50 points** and retry when the connection returns. Points older than **15 minutes** or outside the authorized duty can be discarded. A delayed point shows both its observation and receipt times. Use **Punches** to verify attendance independently of the route.
+
+Tracking ends at sign-out, a company change, or the tracking deadline six hours after the scheduled shift end. If HR disables tracking or closes your attendance by correction or exception, the phone stops when it next confirms the duty state. The Field Portal shows tracking status. Authorized HR reviews the route history.
 
 ## Retention and help
 
 Raw route points are intended to be kept for **30 days**; the deployment administrator must run the scheduled purge for that limit to take effect. Older duties may remain visible without their location points. Only authorized HR/Super staff should open a route for an approved work purpose. Route access and switch changes are audited. Do not share route screenshots or coordinates through an unapproved channel.
 
-If the indicator says tracking is paused or unavailable, first check that the duty is open, this is the enrolled phone, the page is visible, location permission is on, and the connection has returned. Ask HR to check the employee switch and site policy if the problem continues. For the exact messages and recovery steps, see [Common Errors & Solutions](08-common-errors-and-solutions.md).
+If tracking stays paused or unavailable, check the current duty, enrolled phone, location permission and internet. Ask HR to check the employee switch and site policy if the problem continues. See [Common Errors & Solutions](08-common-errors-and-solutions.md#duty-route-tracking-pilot).
 
-Before using this with real employees, HHCIL must approve the employee notice, monitoring purpose, who may review routes, use of personal phones, and the retention procedure. A native Android background-tracking service and automatic geofence-exit alerts are outside this pilot.
+Before using this with real employees, HHCIL must approve the employee notice, monitoring purpose, route access, use of personal phones, and retention procedure. Locked-screen Android tracking is available for separate pilot testing. Automatic geofence-exit alerts remain outside the pilot scope.

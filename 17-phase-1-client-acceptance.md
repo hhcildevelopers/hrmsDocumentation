@@ -11,7 +11,7 @@ Use the separate **HTTPS staging** service supplied by HHCIL. Its records are sy
 | HR / Super Administrator | Select the agreed company and open Dashboard | Figures match the company's lists; review arrows open the right pending queue. |
 | HR onboarding tester | Register Aarav Test with the supplied synthetic details and assignment | One employee, assignment and login; required fields/consent checked. Use Save Personal for profile/identity changes. |
 | HR import tester | Download the selected company's template, choose dropdowns, validate and import a small synthetic file | Row errors are understandable; no partial batch; credentials include employee names and are handed over privately. |
-| Employee / Field Officer | Check assigned duty, use an enabled punch method and review Punches | Only server-confirmed attendance counts; method/times and completed hours agree with HR. |
+| Employee / Field Officer | Check the assigned duty, swipe to punch in and out, and try **Open confirmation** on a separate duty. Open the next duty if it appears on Home. | Each accepted punch is recorded once. **Punches** and HR show matching times, method and completed hours. A future duty displays when punch-in opens. |
 | Attendance reviewer | Review a missed punch, past missing duty, leave or late arrival | Reasoned changes retain history; no automatic absence or invented GPS. |
 | Employee and HR | Send a profile change and a 60/40 nomination, then review in the HR queues | Pending changes do not replace active records; approval updates only the intended fields/set. |
 | Employee and HR | Send a test grievance, reply/resolve, publish and open a notice | Correct company/recipient, clear status/history; no promise of SMS/email/push delivery. |
@@ -22,7 +22,9 @@ Use the corresponding handbook chapter for each form. The developer maintains th
 
 ## Features that may need a separate test window
 
-DigiLocker needs the approved sandbox service; Office Wi-Fi needs the intended office network/backend connection; route maps need working Maps setup. Private uploads, client muster/document downloads and letter issuance also depend on deployment settings and release approval. Tracking uses an enrolled phone with the Field Portal open and visible; it cannot promise locked-phone routes.
+DigiLocker needs the approved sandbox service. Office Wi-Fi needs the intended office network and backend connection. Route maps need working Maps setup. Private uploads, client downloads and letter issuance also depend on deployment settings and release approval.
+
+Browser tracking needs the Field Portal open and visible. Test locked-screen reporting separately with the approved **Hitech HRMS** Android pilot build and a synthetic employee on an enrolled phone. Confirm the track starts after an eligible punch-in and stops after punch-out. Record the app version shown at the bottom of **Menu**. See [Duty-route tracking](13-duty-route-tracking.md#hitech-hrms-android-pilot).
 
 The coordinator can start core UAT while such a dependency is unavailable. Record the affected check as **Blocked**, or **Deferred** only when the owner agrees to its exclusion. Include the owner, reason, next action, retest date and client's scope acknowledgement. Do not mark it Pass. Confirm that unavailable features give safe guidance and do not expose another person's data.
 
@@ -30,7 +32,7 @@ The coordinator can start core UAT while such a dependency is unavailable. Recor
 
 - Payroll runs, payslips, automatic statutory deductions, payable-day rules, break deductions and overtime calculations. Stored salary/rate amounts are inputs and previews.
 - A separate weekly timesheet. Current employee Punches/monthly hours and HR attendance reports provide Phase 1 work-hour review.
-- Native background tracking, biometric punching, automatic exit/no-show alerts or two-person shift handover.
+- Biometric punching, automatic exit/no-show alerts or two-person shift handover. Locked-screen Android tracking has its own pilot checks and approval.
 - Real identity/file sharing, monitoring or legal letter wording without HHCIL's separate approvals. The original nomination “5 tables” wording still needs clarification.
 
 ## Report an issue and finish the review

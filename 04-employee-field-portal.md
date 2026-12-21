@@ -2,22 +2,22 @@
 
 [← Handbook](README.md) · [Previous: common shifts and assignments](03-shift-scheduling.md) · [Next: attendance review →](05-attendance-review.md)
 
-This page is for employees and Field Officers marking **their own** attendance. Use the official Field Portal link from Hitech Group on a phone with location services enabled. Sign in with your **Employee Code or username and password**. An unlinked Field Officer can sign in with a username for authorized operations, but has no personal duty to punch. Staff with access to more than one company choose the working company after sign-in. The web app offers **English / हिंदी**; the choice is remembered on this device.
+This page is for employees and Field Officers marking **their own** attendance. Open the official Field Portal link from Hitech Group. If you are enrolled in the Android pilot, use the **Hitech HRMS** app supplied by the pilot coordinator. It opens with a navy splash screen and shows the installed version at the bottom of **Menu**. Both use your **Employee Code or username and password** and offer **English / हिंदी**. An unlinked Field Officer signs in with a username for authorized operations. Staff with access to multiple companies choose the working company after sign-in.
 
 For personal attendance you need an active employee profile linked to your login, a current site-and-common-shift assignment, and a dated duty. The site may offer GPS, Site QR, or Office Wi-Fi. The phone shows only the methods allowed for your duty. Employees explicitly marked **Field Officer** keep their separate remote-location GPS rule. Every method still requires the enrolled phone and correct duty window. Simply standing at the site does not create attendance.
 
 ## Find things on the phone
 
-- **Home** shows the active duty first (including a night shift that started yesterday), otherwise a punchable duty or your next duty. It shows site, post, address, local time, status, and the main punch button above the map.
-- **Shifts** lists upcoming duties in order and past duties separately. Past duties have no punch button. If a shift is missing, tap **Refresh**, then ask HR or your supervisor to check the current assignment and working days.
+- **Home** shows the active duty first, including a night shift that started yesterday. Otherwise it shows a punchable duty or your next duty. The duty card shows the site, post, address, local times, status, and the punch control when available.
+- **Shifts** lists upcoming and past duties. Punch from **Home**. If a shift is missing, tap **Refresh**, then ask HR or your supervisor to check the assignment and working days.
 - **Punches** shows server attendance sessions, server review decisions, and punches saved on this phone. Choose a month and tap **Show history** to retrieve older server records. A saved-only punch on a different phone cannot appear until that phone syncs it.
 - **Menu** opens a side panel with your name, **My profile** (including **Request profile changes**, **Nomination request** and **My documents**), **Grievances**, **My letters**, and **Sign out** when your account has the relevant access. Eligible employees also see **Leave** for requests and history. A permitted Field Officer can see **Collect documents**, **Transfer employees**, **Attendance corrections**, **Register employee**, **Site visits**, and, if granted more than one company, company choices. The language button is at the top left. The bell at the top right opens your notice inbox and shows an unread count; it does not send push or attendance alerts. See [Employee self-service](11-employee-self-service.md) for nomination steps and [Site visits](14-site-visits.md) for regular and planned visits, including prospects for new clients.
 
-If Home says **Punch in opens at …**, wait until that time. If it says the shift can no longer be punched, contact the supervisor. Do not change your phone clock; the server checks the actual window. For a night shift, follow the date/time shown on the duty card, not just today's date.
+After punch-out, if **Home** lists another duty below the current card, select **Site** on that row to view its details. A future duty shows **Punch in opens at …** until its punch window opens. If the window has closed, contact your supervisor. For a night shift, follow the date and time on the duty card.
 
 If a duty is covered by approved leave, **Home** and **Shifts** show **On approved leave · CL/SL/PL**. The duty stays visible for reference. Home hides its GPS, QR and Office Wi-Fi punch-in buttons and location controls, and explains which work date is covered. A refresh that discovers approved leave also closes an open QR scanner or late-arrival form for that duty. An overnight duty uses its start work date, even after midnight. An already active attendance session keeps its normal punch-out option.
 
-If you need to work on an approved leave day, contact HR to revoke the approval first, then tap **Refresh**. Normal duty, phone and punch-window rules still apply. A pending or rejected leave request does not block punch-in. Returning to Home/Shifts or reopening the visible portal refreshes the current status when online. A phone with cached approved leave keeps that restriction offline; it cannot learn about a new approval or revocation while disconnected. Reconnect and refresh, and check the server's final outcome for any previously queued punch.
+If you need to work on an approved leave day, contact HR to revoke the approval first, then tap **Refresh** while connected. Normal duty, phone and punch-window rules still apply. A pending or rejected leave request does not block punch-in. Cached leave stays in effect while offline. Reconnect and refresh to see changes, then check the server's final outcome for any previously queued punch.
 
 ## Field Officer: register an employee
 
@@ -25,18 +25,18 @@ Open **Menu → Register employee** while online and choose the company where yo
 
 ## Before duty: check the correct site
 
-Read the site name, post, address, and start time. Tap **Check my location** only when you want a fresh check. The phone asks for location permission. The screen then shows approximate GPS accuracy, straight-line distance to the site center, and whether the reading appears inside the configured boundary. The map can show directions after this check, but it does **not** draw the geofence circle. Showing directions sends the checked position to Google Maps. If the map is unavailable, the duty card and punch button can still work.
+Read the site name, post, address, and start time. Tap **Check my location** only when you want a fresh check. The phone asks for location permission. The screen then shows approximate GPS accuracy, straight-line distance to the site center, and whether the reading appears inside the configured boundary. Showing directions sends the checked position to Google Maps. If the map is unavailable, use the address on the duty card and follow the selected punch method's rules.
 
 **A good location preview is not attendance.** A GPS punch requests a **new** reading and waits for the server's decision. QR also needs site GPS or the configured network; Office Wi-Fi uses the public IP seen by HRMS and does not require an invented GPS position. Do not walk away just because Check my location looked good; wait for the selected method's server confirmation.
 
 ## Punch in and punch out
 
-Choose one of the methods shown on the duty card. **GPS** requests a fresh location inside the site boundary. **Site QR** opens the camera; scan the current poster while at the site. The server also requires a valid site GPS fix or the configured office network, so a copied poster alone will not work. **Office Wi-Fi** works only when the backend sees the site's configured public gateway IP. The browser cannot confirm the network name; VPN or shared-network routing can affect this check. QR and Wi-Fi require internet and use the server's receipt time. You may use different enabled methods for punch-in and punch-out.
+If the duty offers several methods, choose one under **Punch method**. When only one is available, it is already selected. **GPS** requests a fresh location at the site. **Scan QR** opens the camera for the current Site QR poster and also requires valid site GPS or a match on the configured office network. **Office Wi-Fi** checks whether HRMS can see the site's configured public gateway IP. A VPN or shared network can affect the result. QR and Wi-Fi need internet. You can use a different enabled method for punch-out.
 
-1. At the assigned gate/post and within the allowed time, tap an available **Punch in** method. A Field Officer with remote-location attendance enabled may punch from another location. Allow camera or location access when the selected method requests it. Keep the screen open until the server responds.
-2. Wait for **Attendance is confirmed**. Check the **Punches** tab for a confirmed/on-shift record. If it is waiting, saved, unknown, or rejected, it is **not** confirmed; read the displayed guidance.
-3. At the end of duty, while still at the site and within the allowed time, choose an available **Punch out** method. A Field Officer may use the same remote-location rule as their punch-in. Again wait for server confirmation. An ordinary punch-out does **not** certify a handover to the incoming guard; follow HHCIL's existing handover procedure.
-4. If your punch-out window has closed, tell your supervisor. An authorized person may record an **exception punch-out** with your verified **actual departure date/time** and a reason. It is marked as an exception, not a GPS-confirmed punch-out.
+1. At the assigned site and within the allowed time, start on the handle at the left of **Swipe right to punch in**. Drag it nearly all the way right and release. You can release just past the right edge. A tap or short swipe leaves the punch untouched.
+2. If swiping is difficult, select **Open confirmation**. Check the site and method, then select **Punch in** or **Cancel**. Allow camera or location access when the selected method requests it.
+3. Wait for **Attendance is confirmed**. Use **Punches** to check the result before retrying. At the end of duty, use **Swipe right to punch out** or **Open confirmation → Punch out**. Follow HHCIL's existing handover procedure separately.
+4. If the punch-out window has closed, give your supervisor the actual departure date and time. An authorized reviewer can verify it and record an **exception punch-out** with a reason.
 
 Completed duties show **worked hours**, calculated from accepted punch-in to punch-out. An open duty has no final total. These hours do not subtract breaks or apply payroll rules.
 
@@ -50,7 +50,7 @@ The phone's GPS uncertainty matters. Example: a site requires **50 m or better**
 
 ## Using another phone
 
-Sign in normally. You can still see your dated duties, confirmed attendance, and server review results. To punch from this phone, read the **Use this phone for attendance** card. It shows how many changes remain. The first phone enrollment is free; signing in again on the same phone does not use an allowance. The initial policy allows **three** changes, but a Super Administrator can change it in App Configuration; use the allowance shown on your phone.
+Sign in normally. You can still see your dated duties, confirmed attendance, and server review results. HRMS attempts to enroll your first attendance device automatically. If you already use another device, check the allowance shown on the **Use this phone for attendance** card. Moving from the browser to the Android app counts as switching devices, even on the same phone.
 
 Before you tap **Use this phone for attendance**, sync any punches saved only on the old phone. They do not move to the new phone. Signing in on the old phone ends your login on this one, so return and sign in here afterward. If the old phone is lost or its saved punch cannot be recovered, tell your supervisor and provide the shift and approximate time; do not claim the missing punch was confirmed. If your change limit is reached, ask HR to review and reset your used count with a reason. A reset does not itself switch phones.
 
@@ -72,7 +72,9 @@ For an issued appointment or contract-extension letter, open **Menu → My lette
 
 ## If internet is unavailable
 
-The **No internet** banner means the server has **not confirmed** any new punch. QR and Wi-Fi cannot be used offline. In limited conditions, the phone may offer **Save punch in on phone** or **Save punch out for review** using GPS. This requires a fresh on-site GPS reading and a still-valid, previously downloaded shift/policy bundle. A bundle issued before site attendance settings changed goes to human review rather than automatic confirmation. Keep the already signed-in page open; after closing/reloading it, you may need to reconnect and sign in before using attendance. Browser storage is not guaranteed to survive clearing data, device loss, or reinstalling the app.
+When Home shows **Offline**, it may offer a GPS swipe to save a punch-in or punch-out on this phone. This requires a fresh GPS reading and a valid policy already saved for the duty. QR and Wi-Fi work online. If site attendance settings changed after the saved policy was downloaded, the punch needs HR review. Keep the signed-in app or tab open if possible and keep the device data until the result is confirmed.
+
+If you see **Reconnect to download the offline policy for this duty**, connect to the internet, open **Home** on the enrolled device and tap **Refresh**. Keep the app open while it downloads the policy. If the message returns the next time you go offline, use an enabled method while online if the window is still open. If you cannot, give your supervisor the duty date, site, time and exact message so they can check the attendance record.
 
 When connectivity returns, open **Punches** and tap **Sync punches** if needed. Status meanings:
 
@@ -89,7 +91,7 @@ Do not tell your supervisor “I punched successfully” if the phone says saved
 
 ## If the phone cannot obtain a usable location
 
-- **Permission denied:** turn on device location, allow location for the official HRMS website in browser settings, then retry.
+- **Permission denied:** turn on device location. Allow precise location for **Hitech HRMS** in Android app settings or allow location for the official HRMS site in your browser. Then retry.
 - **GPS accuracy too weak:** move to a safe, open area **within the site**, wait for a better fix, and tap **Check again** or retry the punch. Do not cross a restricted area to improve GPS.
 - **Outside boundary:** verify the duty site and enter the approved reporting area; if the configured pin/radius is wrong, ask the supervisor to escalate to HR. Do not change coordinates yourself.
 - **No fresh position / timeout:** check that location services are enabled and try again. HTTPS is required for location outside local development.
@@ -98,6 +100,4 @@ Do not tell your supervisor “I punched successfully” if the phone says saved
 
 ## Duty-route tracking pilot
 
-HR can enable a separate duty-route tracking switch for an employee. It is off by default. When enabled, the Home screen shows **Duty route tracking** status after an accepted punch-in. While this page remains open and visible, the phone reports locations at the site's interval. **Last point** means the last upload the server accepted. If the page is hidden, the phone is locked, or GPS is unavailable, the route can have gaps. A missing route point does not cancel a valid punch, and route points are not payroll or attendance evidence.
-
-Tracking stops when the open duty ends, HR disables it, you sign out, or the duty's tracking deadline passes. You can see your status, but this pilot does not show your route history in the Field Portal. Read [Duty-route tracking](13-duty-route-tracking.md) for the full steps and privacy limits. HHCIL must communicate and approve the real-employee monitoring procedure before using this pilot with staff. The portal does **not** track continuously in the background or raise automatic geofence-exit alerts. Only a server-confirmed punch counts as attendance.
+If HR enables route tracking for your Android pilot account, choose **Set up tracking** on your first eligible duty. After setup, tracking starts automatically with a confirmed punch-in and can continue while the phone is locked. A confirmed punch-out stops it. Saving an offline punch-out also stops tracking on the phone while attendance awaits confirmation. In the browser, keep the Field Portal open and visible for route reporting. Read the [tracking guide](13-duty-route-tracking.md) for setup, status messages and what to do if reporting pauses.
