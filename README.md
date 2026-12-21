@@ -2,7 +2,7 @@
 
 This handbook explains what the HRMS currently does, in everyday language. It is for Super Administrators, HR Administrators, Field Officers, employees, attendance reviewers, and Client Portal users. Screens and buttons depend on your access; if you cannot see an action, ask your administrator rather than using someone else's account.
 
-**Field attendance and Android pilot guidance updated 21 December 2026.** For the first client acceptance round, use the separate HTTPS staging service and synthetic training records supplied by HHCIL. Start with [Phase 1 client acceptance](17-phase-1-client-acceptance.md).
+**Field Portal navigation, company switching, attendance history and visit recovery guidance updated 21 December 2026.** For the first client acceptance round, use the separate HTTPS staging service and synthetic training records supplied by HHCIL. Start with [Phase 1 client acceptance](17-phase-1-client-acceptance.md).
 
 > All people, dates, codes, addresses, and coordinates below are **training examples**. Confirm real employee and site details before saving them.
 
@@ -31,6 +31,8 @@ Read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM*
 | Preview, edit, issue or accept a Formalities letter | [Formalities letters](12-formalities-letter-previews.md) |
 | Enable or review duty-route tracking | [Duty-route tracking pilot](13-duty-route-tracking.md) |
 | Record or review Field Officer site visits | [Site visits](14-site-visits.md) |
+
+The Field Portal uses **Home · Shifts · Punches · Menu** for employees with personal attendance. Officers with visit access see **Visits** in place of Shifts and can open their own schedule through **Home → View shifts**. Officers without a linked employee record see only their available work and account controls. See the [phone navigation guide](04-employee-field-portal.md#find-things-on-the-phone) for the tabs, Menu groups and app-version footer, and [company switching](01-sign-in-and-access.md#choose-a-company-and-switch-safely) for the current selection and recovery steps.
 
 ## Normal setup and attendance flow
 

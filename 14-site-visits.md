@@ -4,22 +4,29 @@
 
 A Field Officer can record a **regular visit** to an authorized site or a **planned visit** linked to a one-time plan. Either may involve a prospect for a new client: a prospect does not need an existing client or site. Visits do not punch in/out or prove a travelled route.
 
+## Find your visits and plans
+
+Open **Visits** in the Field Portal's bottom bar and check the company name above the page. It starts on **Plans** with **Due today** selected. Choose **Overdue** or **All** to check other planned visits. **My visits** shows submitted visits and offers **All** or **Follow-up**. **Prospects** shows active new-client prospects. Each tab loads its own results when opened. Select **Load more** for additional records or **Refresh** to reload the current tab and filter.
+
+If the connection drops, rows already loaded for the current filter can remain visible. Changing the tab or filter while offline clears those rows. Reconnect to load the selected view before treating an empty screen as a confirmed result. Recording, planning, opening details and loading more records need internet.
+
 ## Prepare a prospect for a new client
 
-In **Site visits**, add a prospect in the correct company and enter the intended visit location.
+In Admin, open **Site visits → Prospects → Add prospect**. In the Field Portal, open **Visits → Prospects → Add prospect**. Check the company and enter the intended visit location.
 
 | Field | Training example | What to check |
 | --- | --- | --- |
 | Prospect name | `UAT New Facilities Prospect` | Required, 3–180 characters. |
 | Visit address | `UAT Office, Test Road 12` | Required, 8–500 characters; enough detail to find the location. |
 | City / State | `Surat` / `Gujarat` | Both required, 3–100 characters; a two-letter state abbreviation is too short. |
-| Contact name / phone / email | `UAT Contact`; optional approved test contact | Optional; a supplied email must be valid. Leave unknown details blank. |
+| Contact name | `UAT Contact` | Optional in both portals. Leave unknown details blank. |
+| Contact phone / email in Admin | Optional approved test contact | A supplied email must be valid. The Field Portal prospect form offers Contact name only. |
 
 Correct field messages before saving. If a prospect is missing, check the company and whether it was merged or converted before creating another.
 
 ## Field Officer: record a regular visit
 
-1. Open **Menu → Site visits → Regular visit** while online.
+1. Open **Visits** in the bottom bar while online and choose **Record visit**.
 2. Select a granted site or an active company prospect. No client record is required for a prospect visit.
 3. Enter **Purpose**, such as `UAT routine gate review`, and **Notes**, such as `UAT supervisor reviewed the synthetic duty register`. Purpose is 3–250 characters and notes 3–5,000.
 4. Choose **Take photo** to use the phone camera or a supported webcam. Allow camera access, capture and check the thumbnail. Use Retake or Remove to correct it. **Choose existing photo** is available as a fallback. Include **1–3 JPG/PNG photos**, no more than **5 MB each**.
@@ -30,9 +37,11 @@ The browser needs the official HTTPS portal and camera permission. The Hitech HR
 
 ## Plan and complete a visit
 
-HR can assign a one-time visit to an authorized Field Officer; an officer can also plan their own visit. Select a site or prospect, purpose and start/end window. Check the local date/time; end must follow start.
+HR can assign a one-time visit to an authorized Field Officer. In **Visits → Plans**, filter by **Due today**, **Overdue** or **All**. Use **Plan visit** to create your own plan. Select a site or prospect, purpose, start and end. Check the local date and time before saving. The end must be later than the start. A plan needs a submitted visit to be completed, and a regular visit does not create a recurring schedule.
 
-Open the plan when completing it so the actual visit links to it. Submit the real visit even if early or late; actual time and the timing difference stay visible. An overdue plan stays listed. Use a reasoned **Reschedule** or **Cancel** when plans change; history is kept. A plan alone is not a completed visit, and regular visits do not automatically create a recurring schedule.
+Select **Complete visit** on the plan so the submission links to it. The destination and purpose are filled from the plan. Add your notes and photos before submitting. Early and late visits keep their actual submission time. Use **My visits → Follow-up → Details** to find requests for a response. In Admin, authorized staff can reschedule or cancel plans with a reason.
+
+When closing an edited visit, plan, prospect or follow-up response, the Field Portal asks **Discard changes?**. Choose **Keep editing** to retain the open form or **Discard** to close it without saving. Back while a form is open stays on Visits and closes the form or asks about its edits first. After closing it, press Back again if you want to return to the previous page. This protects work during portal navigation. Reloading, signing out or the phone closing the app can still lose unsaved form entries and photos, so submit and check confirmation before leaving.
 
 ## HR: review, map and follow-up
 

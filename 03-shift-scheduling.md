@@ -44,7 +44,7 @@ Open the employee's **Assignments** tab and choose **Transfer / change shift**. 
 - Another client, with its destination site and shift.
 - Another Hitech Group company, when staff has the required company/transfer access. Field Officers additionally need both source and destination site grants.
 
-An authorized Field Officer can use **Field Portal → Menu → Transfer employees**. They need access to the **source and destination companies and sites**, plus the transfer permission. They cannot transfer their own linked employee record. Field Officers cannot give a person their first duty; ask HR if the employee has no assignment. Transfers need an internet connection.
+An authorized Field Officer can use **Field Portal → Menu → Field Officer tools → Transfer employee**. They need access to the **source and destination companies and sites**, plus the transfer permission. They cannot transfer their own linked employee record. Field Officers cannot give a person their first duty; ask HR if the employee has no assignment. Transfers need an internet connection.
 
 If the employee is **not punched in**, the new assignment becomes active when the transfer succeeds. Future unstarted duties are replaced. The old assignment and old attendance remain in history; a cross-company transfer also changes the employee's current company of record.
 

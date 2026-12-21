@@ -18,6 +18,10 @@ If you receive a temporary password, sign in and complete **Create a secure pass
 
 After password change, Admin staff and Field Officers who have company access choose a company on **Select a company**. The Admin Portal's company switcher is near the top-right avatar; a multi-company Field Officer can switch in **Menu**. Switch before creating or reviewing records. For example, a client created while **Hitech Human Capital Pvt Ltd** is selected belongs to that company, not Hitech Human Capital (India) Ltd.
 
+In the Field Portal, open **Menu → Switch company**, expand the company list and select the destination. The current company has a check mark. Scroll the list if necessary. With access to only one company, the menu shows its name without a switch action. Finish and save any open form before switching, and sync waiting punches while connected when possible.
+
+Wait while **Switching company…** appears. The portal reloads after a successful switch, so check the company name before continuing. While a punch, sync or phone change is being processed, wait for it to finish before switching. If **Could not switch company. Try again.** appears, the previous company remains selected. Retry once, then contact your administrator if it continues. The switcher does not transfer an employee to another employer.
+
 If you see **No company is assigned to you**, ask a Super Administrator for a company grant. Do not create another account. Super Administrators can use every active company. Other staff see only their granted active companies, and their feature permissions and Field Officer site grants restrict what they may do inside each one. Switching companies clears the previous company's working view; it does not copy or move records.
 
 An employee's self-service company comes from their linked employee profile. A Client Portal account's company comes from its linked client. They do not choose a different company's data. A company transfer must use the employee's **Assignments** workflow, not the company switcher.
