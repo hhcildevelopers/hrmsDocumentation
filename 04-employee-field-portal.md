@@ -77,6 +77,8 @@ After a normal transfer or shift change, tap **Refresh** on Home/Shifts. Check t
 
 Field Officers with transfer permission can open **Menu → Field Officer tools → Transfer employee**, search for an employee, inspect the current assignment, choose the destination site/post, common shift and working days, then provide a reason. They need access to both source and destination companies/sites. This needs internet and does not complete a physical handover. For the full rules, see [Common shifts and assignments](03-shift-scheduling.md).
 
+**Working days** starts with the employee's current schedule. Tap individual days or use **Mon–Fri**, **Mon–Sat**, or **All 7 days**. Blue buttons show selected days. Check the selected count and **Weekly off** summary before submitting. Choose at least one day.
+
 For read-only personal details and document uploads, see [Employee records and documents](07-employee-records-and-documents.md).
 
 For leave requests, balances and company holidays, see [Leave policies, requests and balances](09-leave-setup.md). Leave submission needs internet; it does not join the offline punch queue.
@@ -115,4 +117,6 @@ Do not tell your supervisor “I punched successfully” if the phone says saved
 
 ## Duty-route tracking pilot
 
-If HR enables route tracking for your Android pilot account, choose **Set up tracking** on your first eligible duty. After setup, tracking starts automatically with a confirmed punch-in and can continue while the phone is locked. A confirmed punch-out stops it. Saving an offline punch-out also stops tracking on the phone while attendance awaits confirmation. In the browser, keep the Field Portal open and visible for route reporting. Read the [tracking guide](13-duty-route-tracking.md) for setup, status messages and what to do if reporting pauses.
+If HR enables route tracking for your Android pilot account, choose **Set up tracking** on your first eligible duty. After setup, the app checks the confirmed punch-in and starts tracking automatically, even while **Home** refreshes. Home shows tracking guidance only when you need to finish setup or allow permissions. Check the ongoing Android notification while the service runs.
+
+If reporting stops, reconnect with the app open, or reopen it while connected. The app resumes automatically for an eligible duty. A confirmed punch-out or a saved offline punch-out stops tracking. In the browser, keep the Field Portal open and visible for route reporting. Read the [tracking guide](13-duty-route-tracking.md) for setup and recovery.

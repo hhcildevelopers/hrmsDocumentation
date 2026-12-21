@@ -27,7 +27,14 @@ Use the corresponding handbook chapter for each form. The developer maintains th
 
 DigiLocker needs the approved sandbox service. Office Wi-Fi needs the intended office network and backend connection. Route maps need working Maps setup. Private uploads, client downloads and letter issuance also depend on deployment settings and release approval.
 
-Browser tracking needs the Field Portal open and visible. Test locked-screen reporting separately with the approved **Hitech HRMS** Android pilot build and a synthetic employee on an enrolled phone. Confirm the track starts after an eligible punch-in and stops after punch-out. Record the app version shown at the bottom of **Menu**. See [Duty-route tracking](13-duty-route-tracking.md#hitech-hrms-android-pilot).
+Browser tracking needs the Field Portal open and visible. Test locked-screen reporting separately with the approved **Hitech HRMS** Android pilot build and a synthetic employee on an enrolled phone. Record the app version shown at the bottom of **Menu**.
+
+1. Finish setup on an eligible duty. Verify the Android notification after the confirmed punch-in, including while Home is still refreshing. Lock the phone and have HR check the reported points.
+2. Interrupt reporting during the open duty, then reopen the app while connected. Verify that the Android notification and reporting return automatically after the eligibility check.
+3. Confirm that a saved offline punch-out stops reporting while it awaits review. On a separate test, reject the offline punch-out and verify recovery when the duty is still eligible. A confirmed punch-out ends reporting.
+4. While the first-time setup dialog is open, have HR disable tracking for the test account. Check that the dialog closes after the app picks up the change and that the punch remains in **Punches**.
+
+See [Duty-route tracking](13-duty-route-tracking.md#hitech-hrms-android-pilot) for the employee and HR steps.
 
 The coordinator can start core UAT while such a dependency is unavailable. Record the affected check as **Blocked**, or **Deferred** only when the owner agrees to its exclusion. Include the owner, reason, next action, retest date and client's scope acknowledgement. Do not mark it Pass. Confirm that unavailable features give safe guidance and do not expose another person's data.
 

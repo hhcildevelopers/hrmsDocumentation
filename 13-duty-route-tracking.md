@@ -23,10 +23,12 @@ If more than 500 points exist, only the first 500 are shown; **Last shown** is t
 ### Hitech HRMS Android pilot
 
 1. Use your enrolled attendance phone. Once your punch-in is confirmed on the first eligible duty, select **Set up tracking** on **Home**, read the notice and choose **Continue**. Allow precise location and notifications when requested.
-2. Once set up, keep the app open through punch-in so it can start tracking automatically. **Duty tracking active, including with the screen locked** and the ongoing Android notification show that tracking is running. **Last accepted point** is the time of the most recent location accepted by HRMS.
-3. Confirm punch-out to stop tracking. A saved offline punch-out stops tracking on the phone while the punch awaits confirmation or HR review. If the punch-out is rejected and the duty is still open, reopen the app and select **Resume tracking** if shown.
+2. Once set up, keep the app open through punch-in. Tracking can start after the confirmed punch-in while **Home** is still refreshing. Home shows guidance when setup or permissions need attention. The ongoing Android notification shows when the service is running. HR can check **Last observed** and the reported points in **Duty tracking**.
+3. Confirm punch-out to stop tracking. A saved offline punch-out stops tracking on the phone while the punch awaits confirmation or HR review. If the punch-out is rejected, the app resumes tracking after the server confirms the duty is still open and eligible.
 
-If the app shows **Waiting for an accurate location**, turn on location and move to a safe spot with a clearer signal. If setup is required, check the app's location and notification permissions. If Android interrupts an eligible open duty, reopen the app and follow **Resume tracking** or **Retry** when offered. Your accepted punch remains recorded while you fix tracking. A saved offline punch-in can start tracking only after the server confirms an open duty and the app is open again.
+If Android interrupts reporting, reopen the app while connected. If the app is already open, restore the connection. Tracking resumes automatically after the app checks the duty and permissions. A temporary server error may delay the next check.
+
+If **Allow tracking permissions** appears, follow the prompt or allow precise location and notifications for Hitech HRMS in Android settings. Return to the app after changing permissions. The setup dialog closes when HR turns tracking off or the duty becomes ineligible and the app detects the change. Your accepted punch remains recorded. A saved offline punch-in can start tracking only after the server confirms an open duty and the app is open again.
 
 ### Field Portal in a browser
 
@@ -36,7 +38,7 @@ Keep the page open and visible while on duty and allow location for the official
 
 The phone can temporarily keep up to **50 points** and retry when the connection returns. Points older than **15 minutes** or outside the authorized duty can be discarded. A delayed point shows both its observation and receipt times. Use **Punches** to verify attendance independently of the route.
 
-Tracking ends at sign-out, a company change, or the tracking deadline six hours after the scheduled shift end. If HR disables tracking or closes your attendance by correction or exception, the phone stops when it next confirms the duty state. The Field Portal shows tracking status. Authorized HR reviews the route history.
+Tracking ends at sign-out, a company change, or the tracking deadline six hours after the scheduled shift end. If HR disables tracking or closes your attendance by correction or exception, the phone stops when it next confirms the duty state.
 
 ## Retention and help
 
