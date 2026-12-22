@@ -12,7 +12,7 @@
 
 These are separate entry points. A valid Employee Code does not let someone sign in to Admin, and a Client Code does not let someone sign in to Field. Every portal requires a password. Codes are unique across the group, so an employee or client does not choose a company before entering credentials. **For Admin, use your username even if the current sign-in field mentions an employee ID**; Employee Code login belongs to the Field Portal.
 
-If you receive a temporary password, sign in and complete **Create a secure password** first. Use at least 12 characters with uppercase and lowercase letters, a number, and a symbol. Do not include your username or reuse the temporary password. Never share either password or send it in a chat group. An account has one active login session: signing in on another browser or phone can end the earlier session. After repeated failed attempts, stop guessing and contact an administrator.
+If you receive a temporary password, sign in and follow the password-change prompt. Use **4 to 10 characters** for your new password. You can use letters, digits, symbols or spaces in any combination. Spaces count and must be entered the same way each time. Choose a different password from the one you use to sign in now. Existing passwords and temporary passwords still work at sign-in, including those longer than 10 characters. Keep both passwords private. Signing in on another browser or phone can end your earlier session. After repeated failed attempts, contact an administrator.
 
 ## Keep me signed in on the Field Portal
 

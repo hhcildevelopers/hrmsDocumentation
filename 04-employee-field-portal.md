@@ -36,6 +36,8 @@ If you need to work on an approved leave day, contact HR to revoke the approval 
 
 ## Field Officer: register an employee
 
+Enter the employee’s **12-digit UAN** in both **Manual registration** and **Aadhaar-verified registration**. The Field Portal requires it before saving. HR can find the saved UAN under **Statutory & bank**.
+
 Open **Menu → Register employee** while online and choose the company where you have access to the destination site. Select **Manual registration** to enter the employee's details, or **Aadhaar-verified registration** when DigiLocker is available and the employee agrees to that separate check. For DigiLocker, enter the Aadhaar number, open the provider page, complete sharing there, return to this app and tap **Check verification status**. Review any suggested name, birth date, gender and present address before filling the remaining fields. HRMS matches only the last four Aadhaar digits. If the provider cannot complete, switch to Manual; no partial employee was created. The final save creates the employee, first duty and login together, and shows the temporary password once. See [Create an employee and first duty](02-clients-sites-employees.md#create-an-employee-and-first-duty) for every required field and the consent rules.
 
 ## Before duty: check the correct site
