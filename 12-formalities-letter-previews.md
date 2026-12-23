@@ -13,13 +13,13 @@ The eight supplied default styles are **Parking Assistant appointment**, **Appoi
 3. Ask a Super Administrator to complete the Company's **Legal / registered name**, address, **Letter signatory**, and **Signatory title** in its Company profile. The Company **Document Bucket** must have a current **Logo** and **Authorized signature** image. These images must be JPG or PNG.
 4. For appointment and extension letters, confirm the contract start and end dates, duration and notice period from the approved terms. For absence or termination letters, confirm the recipient address and reported facts and dates. The second notice also needs the first-notice date. The form does not infer an allegation or disciplinary decision from attendance.
 
-If **Formalities letters** is missing from the Admin menu, ask a Super Administrator to check your Formalities permission and company access. Do not use another person's account.
+If **Formalities** is missing from the Admin menu, ask a Super Administrator to check your Formalities permission and company access. Do not use another person's account.
 
 The **Issue letter** action requires the Formalities **Approve** permission. Super Administrators receive this protected permission automatically. A Super Administrator must enable **Formalities letters → Approve** on the HR Administrator role before HR users can issue, replace, or void letters.
 
 ## Generate and review
 
-1. Open **Formalities letters**. Search for the employee by name or code, then choose the matching style and version. Company-specific published wording can take precedence over the group default. Confirm which version appears in the picker.
+1. Open **Formalities → Create letter**. Search for the employee by name or code, then choose the matching style and version. Company-specific published wording can take precedence over the group default. Confirm which version appears in the picker.
 2. Set the printed **Letter date**. Complete the fields shown for that style: contract dates and notice for an appointment/extension, or reported facts, address and dates for an absence/termination letter. Check any duration warning. Do not enter a guessed fact to make the form pass.
 3. Choose **View** to inspect the unsaved PDF. Check every page: employee, company, client/site, dates, wording, letterhead, signatory and any salary information. Closing this view discards its temporary browser copy; no history entry is made.
 4. Tick the confirmation for the displayed fields, then choose **Generate preview**. The system checks current records again. A successful preview appears in **Generated preview history**. Details changed after View may appear differently in the saved preview, so open the saved copy too.
@@ -29,12 +29,34 @@ The printed Letter date does not look up old employee or salary data. **View** a
 
 ## Edit reusable wording or create a Custom letter
 
-1. Choose a style and **Edit reusable style**. It resumes the latest unfinished draft for that style and scope, or creates one if none exists. To reopen an older draft, choose it under **Reusable letter drafts**. To start a new letter type, enter a **Custom letter name** and choose **Create custom letter**. The selected company is the usual scope; only Super Admin can choose a group-wide scope.
-2. In the editor, change wording and permitted tables. Blue **HRMS fields** show current employee values for review but stay as protected fields in the reusable template. Do not type an employee's name, ID, or salary as ordinary reusable text. Company letterhead and signature come from controlled Company records.
-3. Choose **Save draft**, then **Preview draft PDF**. Complete the employee and style-specific fields in the main form first. Saving a draft does not publish it. An authorized Formalities approver checks the complete PDF, confirms that no employee-specific text was typed into reusable wording, and chooses **Publish version**. A published version is frozen; later changes need another draft and version.
-4. Select the published version, **Generate preview** for the employee, review that saved PDF, then use **Issue letter** if the content and signing authority have been approved. Issuing a Custom letter also requires a separate confirmation of its wording and recipient.
+1. On **Create letter**, choose a style and select **Edit reusable style**. It resumes the latest unfinished draft for that style and scope, or creates one if none exists. To reopen an older draft, select **Edit** on its row under **Reusable drafts**. To start a new letter type, enter a **Custom letter name** and choose **Create custom letter** on that tab. The selected company is the default scope. Only Super Administrators can choose the group-wide scope.
+2. Edit the wording and use **Insert HRMS field** for employee details. For example, place the cursor after **Employee name** and insert **Employee code**. Blue fields show the selected employee's current values while keeping the reusable wording free of personal data. The company letterhead and signature come from the company profile.
+3. Use **Table** in the toolbar to add a two-row, two-column table with a header row. Check the table's text, wrapping and alignment in the PDF preview. The preview preserves left, center and right cell alignment.
+4. Choose **Save draft** and wait for **Draft saved (revision …)** at the bottom of the editor. Then use **Preview draft PDF**. If preview is unavailable, complete the employee and style-specific fields on **Create letter** and reopen the draft.
+5. An authorized Formalities approver reviews the complete draft PDF, confirms that the reusable wording contains no employee-specific text and chooses **Publish version**. A published version is frozen. Later changes need another draft and version.
+6. Select the published version and choose **Generate preview** for the employee. Review the saved PDF before choosing **Issue letter**. Issuing a Custom letter also requires a separate confirmation of its wording and recipient.
 
-**Clear company drafts** removes every unpublished draft for the selected company, including other HR users' drafts. It needs Formalities Approve permission and the typed confirmation `DELETE DRAFTS`. Published versions, saved previews, and issued letters remain. Ask the other editors before using it.
+### Keep or discard unsaved edits
+
+When the editor shows **Unsaved changes**, choose **Save draft** before leaving. Closing the editor opens **Discard unsaved changes?**. Choose **Cancel** to keep editing or **Discard changes** to close the editor. When you reopen the draft, it shows the last saved revision.
+
+Leaving the page, using Back, refreshing or closing the browser tab can also bring up a confirmation. Choose the option to stay on the page if you want to save your edits.
+
+### Delete unfinished drafts
+
+1. In **Reusable drafts**, choose the trash icon on a row to delete that draft, or tick up to 100 drafts and choose **Delete selected**. Selections stay checked as you choose **Load more drafts**.
+2. Review the draft names and scopes in the confirmation before deleting. HR needs **Formalities Approve** permission. Super Administrators can also select drafts marked **Group (all companies)**.
+3. If another editor saved, published, or deleted a selected draft, review the refreshed list and select the drafts again. The whole selection must still be current for deletion to succeed.
+
+For a full company cleanup, open **More actions → Clear company drafts** and type `DELETE DRAFTS`. This removes every unpublished draft for the selected company, including other HR users' drafts. Published versions, saved previews, and issued letters remain available. Ask the other editors before clearing the company drafts.
+
+### Add the employee's address
+
+1. In the letter editor, place the cursor where the address should appear and choose **Insert HRMS field → Employee address**. A separate paragraph below **Employee name** works well for a multiline address.
+2. Choose **Save draft**. With an employee selected, the editor uses their **Present address** from **Employees → employee details → Personal**. Staff need Employee **View** permission to preview or open letters containing this field. If the address is missing, save it in Personal before previewing.
+3. Use **Preview draft PDF** to check the address and line wrapping. For absence and termination letters, complete the separate **Recipient address** in the main form as required.
+
+A saved preview records the address used when it was generated. If the Present address changes before issuing, generate and review a new preview. Issued PDFs keep the address they were issued with.
 
 ## Check the salary annexure
 
