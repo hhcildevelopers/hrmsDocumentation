@@ -51,11 +51,11 @@ For the current detailed salary setup, authorized HR opens **Common → Designat
 
 On the employee's **Salary** tab, check **Employee Salary** and its **As-on date**. The label shows whether the employee inherits a designation rate or has a **Manual employee override**. A missing rate is shown as **Rate not configured**; it does not silently become a zero salary. HR can choose **Create manual salary version** for an individually agreed salary or **Return to inherited rate** to resume the applicable designation rate. Earlier versions remain in **Salary version history**. After a client transfer or designation change, review any active manual override against the new context. Gross, CTC and Take-home are previews, not a payslip. A monthly appointment preview also needs a complete, reconciling salary annexure; see [Formalities letter previews](12-formalities-letter-previews.md).
 
-The employee sees their own currently effective family, nomination and pay terms in **Field Portal → My profile**. Future-dated pay changes are not shown there before they take effect. The employee can request a replacement nomination for HR review, but cannot directly edit the active family, nominee or pay records. Family and pay changes remain outside the profile-request form; ask HR to correct an error.
+Employees can view their family and nominee details in **Field Portal → My profile** and request a replacement nomination for HR review. Contact HR to correct family details or ask about pay terms.
 
 ## Upload a document
 
-Open **Documents** on the employee's Admin detail page. Choose the right type: **Aadhaar front**, **Aadhaar back**, **PAN**, **Voter ID**, **Bank proof**, **Signature**, or **Passport-size photo**. Other types are not accepted by this flow.
+Open **Documents** on the employee's Admin detail page. Choose **Aadhaar front**, **Aadhaar back**, **PAN**, **Voter ID**, **Bank proof**, **Signature**, **Passport-size photo**, **Police verification**, or **Medical insurance**. Police verification and medical insurance are optional. Upload either file when it becomes available.
 
 1. Choose the type **before** selecting the file. Use a PDF, JPG or PNG no larger than **5 MB**. A passport-size photo must be **JPG or PNG**, not PDF. Do not put an Aadhaar/PAN/account number in the filename.
 2. Inspect the **Before upload** preview. Confirm it is the correct employee, correct side of the document, readable and upright. If it is wrong, choose **Choose another file**. A preview is for checking the file, not identity verification.
@@ -65,6 +65,8 @@ Open **Documents** on the employee's Admin detail page. Choose the right type: *
 An employee can also open **Menu → My profile → My documents** in the Field Portal to upload permitted documents and view/download their own records. An authorized Field Officer uses **Menu → Collect documents**, searches for an employee at a granted site, selects the person, checks their identity, and uploads. Uploading requires a connection; it is not an offline punch queue.
 
 The status **Received** means a file was uploaded. **Staff-reviewed** means a permitted staff member inspected it using **Mark reviewed**. Neither status means the number or identity was verified by a government or KYC service. Do not tell an employee or client that a file is KYC-verified on the strength of these labels.
+
+When client document sharing is enabled, the linked client can see the current staff-reviewed versions for employees at its assigned sites, including police verification and medical insurance. Use **Client preview** to check what the client can see. Authorized HR can use **Hide from client** on an individual version.
 
 ## Correct or remove a wrong file
 

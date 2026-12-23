@@ -29,9 +29,9 @@ Correct field messages before saving. If a prospect is missing, check the compan
 1. Open **Visits** in the bottom bar while online and choose **Record visit**.
 2. Select a granted site or an active company prospect. No client record is required for a prospect visit.
 3. Enter **Purpose**, such as `UAT routine gate review`, and **Notes**, such as `UAT supervisor reviewed the synthetic duty register`. Purpose is 3–250 characters and notes 3–5,000.
-4. Choose **Take photo** to use the phone camera or a supported webcam. Allow camera access, capture and check the thumbnail. Use Retake or Remove to correct it. **Choose existing photo** is available as a fallback. Include **1–3 JPG/PNG photos**, no more than **5 MB each**.
-5. Include current GPS if appropriate. Location is optional: retry or submit without it if unavailable. Do not substitute the site's center or an invented location.
-6. Select **Submit visit** and wait for confirmation. The actual time comes from the server. If the response is lost, check the saved list before retrying.
+4. Choose **Take photo** to use the phone camera or a supported webcam. Allow camera access, capture and check the thumbnail. Use **Retake photo** or **Remove photo** to correct it. Include **1–3 JPG/PNG photos**, up to **5 MB each**.
+5. The form shows **GPS location required**. Allow location access when prompted. If the portal cannot get your location, turn on location services, allow access and select **Retry location**.
+6. Select **Submit visit** and wait for confirmation. The actual time comes from the server. If the response is lost, use **Retry submission** in the open form. If you already closed it, check **My visits** before starting another visit.
 
 The browser needs the official HTTPS portal and camera permission. The Hitech HRMS Android pilot opens the phone's camera and returns the photo to the visit draft. Check the thumbnail before submitting. If Android closed the app and the draft was lost, reopen the visit and take the photo again. Use approved synthetic photos for acceptance.
 
@@ -39,7 +39,7 @@ The browser needs the official HTTPS portal and camera permission. The Hitech HR
 
 HR can assign a one-time visit to an authorized Field Officer. In **Visits → Plans**, filter by **Due today**, **Overdue** or **All**. Use **Plan visit** to create your own plan. Select a site or prospect, purpose, start and end. Check the local date and time before saving. The end must be later than the start. A plan needs a submitted visit to be completed, and a regular visit does not create a recurring schedule.
 
-Select **Complete visit** on the plan so the submission links to it. The destination and purpose are filled from the plan. Add your notes and photos before submitting. Early and late visits keep their actual submission time. Use **My visits → Follow-up → Details** to find requests for a response. In Admin, authorized staff can reschedule or cancel plans with a reason.
+Select **Complete visit** on the plan so the submission links to it. The destination and purpose are filled from the plan. Add your notes, take photos and allow location access when submitting. Early and late visits keep their actual submission time. Use **My visits → Follow-up → Details** to find requests for a response. In Admin, authorized staff can reschedule or cancel plans with a reason.
 
 When closing an edited visit, plan, prospect or follow-up response, the Field Portal asks **Discard changes?**. Choose **Keep editing** to retain the open form or **Discard** to close it without saving. Back while a form is open stays on Visits and closes the form or asks about its edits first. After closing it, press Back again if you want to return to the previous page. This protects work during portal navigation. Reloading, signing out or the phone closing the app can still lose unsaved form entries and photos, so submit and check confirmation before leaving.
 
@@ -49,14 +49,14 @@ Open **Site visits** in the selected company and choose **Visits**, **Planned vi
 
 When reported GPS exists, **Open in Google Maps** opens that point in a new tab and shares its coordinates with Google. It is the phone's report, not the site's configured center; check accuracy. The action is absent without GPS, while photos and notes remain available.
 
-Mark the visit reviewed or request follow-up with a clear reason. The submitting officer can respond with text and optional photos using the same capture controls. Earlier evidence and decisions remain. HR can merge duplicates or link a prospect to an already-created client and optional site in the same company without rewriting old visits.
+Mark the visit reviewed or request follow-up with a clear reason. The submitting officer can respond with text and optional photos using **Take photo** or **Choose existing photo**. Earlier evidence and decisions remain. HR can merge duplicates or link a prospect to an already-created client and optional site in the same company without rewriting old visits.
 
 ## Recover from a problem
 
 - **Site missing:** HR checks company, active site and operations grant.
 - **Validation error:** correct the highlighted field; use a full state name, useful address, valid optional email and permitted photos.
-- **Camera denied/unavailable:** check camera permission for the official portal in your browser or for Hitech HRMS in Android settings. You can also use **Choose existing photo**.
-- **Location unavailable:** retry or submit without GPS; required notes/photos still apply.
+- **Camera denied/unavailable:** allow camera access for the official portal in your browser or for Hitech HRMS in Android settings. Use a camera-equipped device to record the visit.
+- **Location unavailable:** turn on location services, allow the portal to access your location and choose **Retry location**. The open form keeps your notes and photos for the retry.
 - **Offline or uncertain save:** reconnect and check the saved list before retrying. Visits do not join the offline attendance queue.
 - **Record changed:** refresh before editing rather than overwriting a newer plan, prospect or review.
 
