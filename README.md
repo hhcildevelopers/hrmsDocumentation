@@ -2,13 +2,13 @@
 
 This handbook explains what the HRMS currently does, in everyday language. It is for Super Administrators, HR Administrators, Field Officers, employees, attendance reviewers, and Client Portal users. Screens and buttons depend on your access; if you cannot see an action, ask your administrator rather than using someone else's account.
 
-**Field Portal navigation, company switching, attendance history and visit recovery guidance updated 21 December 2026.** For the first client acceptance round, use the separate HTTPS staging service and synthetic training records supplied by HHCIL. Start with [Phase 1 client acceptance](17-phase-1-client-acceptance.md).
+**Field Portal Home, Quick Call and client acceptance guidance updated 24 December 2026.** For the first client acceptance round, use the separate HTTPS staging service and synthetic training records supplied by HHCIL. Start with [Phase 1 client acceptance](17-phase-1-client-acceptance.md).
 
 > All people, dates, codes, addresses, and coordinates below are **training examples**. Confirm real employee and site details before saving them.
 
 ## Dates and times on screen
 
-Read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM**. For example, `03-11-2026, 05:38:45 PM` is shown in India time. The screens do not add an `IST` suffix to each time. Date and time entry fields may look different depending on your browser; enter the requested date or time in the field rather than retyping a displayed value. A duty's work date remains the date on which its shift starts. Attendance correction and exception entry fields use the site's timezone, as explained in [Attendance review](05-attendance-review.md).
+Most read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM**. For example, `03-11-2026, 05:38:45 PM` is shown in India time. The Field Portal Home card shows a shorter time range for same-day duties and includes both dates for overnight duties. The work date is the day the duty starts in the site's local time. Date and time entry fields may look different depending on your browser. Attendance correction and exception entry fields use the site's timezone, as explained in [Attendance review](05-attendance-review.md).
 
 ## Find your guide
 
@@ -21,6 +21,7 @@ Read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM*
 | Create clients, sites, geofences or employees | [Clients, sites and employees](02-clients-sites-employees.md) |
 | Set a common shift, assign duty or transfer an employee | [Common shifts and assignments](03-shift-scheduling.md) |
 | Punch on a phone or work as a Field Officer | [Field Portal](04-employee-field-portal.md) |
+| Find and call an employee at a granted site | [Quick Call for Field Officers](04-employee-field-portal.md#quick-call-for-field-officers) |
 | Review punches, working hours or exceptions | [Attendance review](05-attendance-review.md) |
 | Fix a problem or understand a term | [Troubleshooting and terms](06-troubleshooting-and-terms.md) |
 | Enter private profile/bank details or handle documents | [Employee records and documents](07-employee-records-and-documents.md) |
@@ -32,7 +33,7 @@ Read-only dates appear as **DD-MM-YYYY** and recorded times as **hh:mm:ss AM/PM*
 | Enable or review duty-route tracking | [Duty-route tracking pilot](13-duty-route-tracking.md) |
 | Record or review Field Officer site visits | [Site visits](14-site-visits.md) |
 
-The Field Portal uses **Home · Shifts · Punches · Menu** for employees with personal attendance. Officers with visit access see **Visits** in place of Shifts and can open their own schedule through **Home → View shifts**. Officers without a linked employee record see only their available work and account controls. See the [phone navigation guide](04-employee-field-portal.md#find-things-on-the-phone) for the tabs, Menu groups and app-version footer, and [company switching](01-sign-in-and-access.md#choose-a-company-and-switch-safely) for the current selection and recovery steps.
+The Field Portal uses **Home · Shifts · Punches · Menu** for employees with personal attendance. Officers with visit access see **Visits** in the bottom bar and can open their own schedule through **Home → Quick actions → Shifts**. Officers without a linked employee record see the tools available to their account. See the [phone navigation guide](04-employee-field-portal.md#find-things-on-the-phone) for tabs, Menu groups and where to find the app version. For company selection and recovery steps, see [Company switching](01-sign-in-and-access.md#choose-a-company-and-switch-safely).
 
 ## Normal setup and attendance flow
 

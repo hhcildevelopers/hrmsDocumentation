@@ -8,23 +8,25 @@ For personal attendance you need an active employee profile linked to your login
 
 ## Find things on the phone
 
-- **Home** shows the active duty first, including a night shift that started yesterday. Otherwise it shows a punchable duty or your next duty. The duty card shows the site, local times, status and the punch control when available.
-- Below the punch control, expand **Site details** to see the post, address, location check and map when available.
+- **Home** shows the active duty first, including a night shift that started yesterday. Otherwise it shows a punchable duty or your next duty. The header shows the current date and selected company. Use the date and time on the duty card to check the duty itself.
+- The duty card shows the site, attendance status and punch control when available. A same-day duty shows its time range with **Today** or its work date beside the shift name. An overnight duty shows the date and time at both ends. Duty times use the site's local time.
+- Expand **Site details** at the bottom of the duty card for the post, address, location check and map when available.
+- **Quick actions** shows the tools available to your Field Officer account, such as **Quick Call**, **Shifts** and **Attendance corrections**. **My account** gives you shortcuts to personal tasks as your access allows.
 - **Shifts** lists upcoming and past duties. Punch from **Home**. If a shift is missing, tap **Refresh**, then ask HR or your supervisor to check the assignment and working days.
 - **Punches** first shows recent server attendance and sync/review results. **Total in shown records** covers only the displayed sessions. Choose **Attendance month → Show history** for a month's server records and completed hours. Changing the month field alone does not load that month. After loading, check the month beside **Total worked this month**. A failed load leaves the previous results visible with an error. A punch saved only on another phone appears here only after that phone sends it to the server.
-- **Menu** opens a drawer over the current page. **My account** contains **My profile**, **Leave**, **Grievances** and **My letters** as your access allows. Profile change requests, nominations and your documents are inside **My profile**. **Field Officer tools** contains authorized **Attendance corrections**, **Transfer employee**, **Register employee** and **Collect documents** actions. Empty groups are hidden. Use the language button at the top left and, when available, the notice bell at the top right.
+- **Menu** opens a drawer over the current page. **My account** contains **My profile**, **Leave**, **Grievances** and **My letters** as your access allows. Profile change requests, nominations and your documents are inside **My profile**. **Field Officer tools** contains authorized **Quick Call**, **Attendance corrections**, **Transfer employee**, **Register employee** and **Collect documents** actions. Empty groups are hidden. Use the language button at the top left and, when available, the notice bell at the top right.
 
 The bottom bar matches your work and account access.
 
 | Your account in the selected company | Bottom tabs | Where to find the schedule |
 | --- | --- | --- |
 | Employee with personal attendance and no visit access | **Home · Shifts · Punches · Menu** | **Shifts** |
-| Field Officer with personal attendance and visit access | **Home · Visits · Punches · Menu** | **Home → View shifts** |
+| Field Officer with personal attendance and visit access | **Home · Visits · Punches · Menu** | **Home → Quick actions → Shifts** |
 | Field Officer with visit access and no linked employee record | **Home · Visits · Menu** | Personal shifts and punches need a linked employee record. |
 
 An officer without visit access sees only the other tabs their account permits. When no employee record is linked in the selected company, **Home** shows available officer tasks. See [Site visits](14-site-visits.md) and [Employee self-service](11-employee-self-service.md).
 
-Close Menu with its close button, by tapping outside it, or with Back. With a keyboard, Tab moves between menu controls and Escape closes the expanded company list or the drawer. **Sign out** and **Hitech HRMS** remain at the bottom while the menu contents scroll. The Android app also shows its installed version there, such as **Hitech HRMS · v0.1.8**. The browser footer shows the product name.
+Close Menu with its close button, by tapping outside it, or with Back. With a keyboard, Tab moves between menu controls and Escape closes the expanded company list or the drawer. **Sign out** and **Hitech HRMS** remain at the bottom while the menu contents scroll. The Android app shows its installed version beside the product name.
 
 For staff with several companies, expand **Menu → Switch company** and select a company from the list. The selected company is highlighted with a check mark. A single-company account sees a company label instead. Follow [company switching and recovery](01-sign-in-and-access.md#choose-a-company-and-switch-safely) if switching fails. A saved link to an unavailable page returns you to Home with a message. Ask HR to check your account and grants if the page is needed for your work.
 
@@ -33,6 +35,14 @@ After punch-out, if **Home** lists another duty below the current card, select *
 If a duty is covered by approved leave, **Home** and **Shifts** show **On approved leave · CL/SL/PL**. The duty stays visible for reference. Home hides its GPS, QR and Office Wi-Fi punch-in buttons and location controls, and explains which work date is covered. A refresh that discovers approved leave also closes an open QR scanner or late-arrival form for that duty. An overnight duty uses its start work date, even after midnight. An already active attendance session keeps its normal punch-out option.
 
 If you need to work on an approved leave day, contact HR to revoke the approval first, then tap **Refresh** while connected. Normal duty, phone and punch-window rules still apply. A pending or rejected leave request does not block punch-in. Cached leave stays in effect while offline. Reconnect and refresh to see changes, then check the server's final outcome for any previously queued punch.
+
+## Quick Call for Field Officers
+
+1. Connect to the internet and select the working company. Open **Home → Quick actions → Quick Call** or **Menu → Field Officer tools → Quick Call**. If you have an officer account without a linked employee profile, look under **Field Officer tools** on **Home**.
+2. Use **Search by employee name or ID**. Each row shows its serial number, employee code (**ID No.**), name and contact number when available. The list includes active employees currently assigned to your granted sites in the selected company, including employees who are off duty. Tap **Load more** when it appears.
+3. Tap the number or phone icon to open the dialer, then place the call from there. On a desktop browser, this needs a calling app that can open phone links. If you see **Number unavailable**, ask HR to check the mobile number in the employee's record.
+
+If contacts fail to load, check your connection and tap **Retry**. If an employee is missing, clear the search, confirm the company and ask HR to check their current assignment and your site access. If **Quick Call** is missing, ask an administrator to check your Field Officer role and the **List** and **View** permissions for Employees.
 
 ## Field Officer: register an employee
 
@@ -44,7 +54,7 @@ Tap **Create employee and login** and wait for the result. Tap **Copy temporary 
 
 ## Before duty: check the correct site
 
-Read the site name, post, address, and start time. Tap **Check my location** only when you want a fresh check. The phone asks for location permission. The screen then shows approximate GPS accuracy, straight-line distance to the site center, and whether the reading appears inside the configured boundary. Showing directions sends the checked position to Google Maps. If the map is unavailable, use the address on the duty card and follow the selected punch method's rules.
+Check the site name and start time, then expand **Site details** for the post and address. When **Check my location** is available, tap it to request a fresh GPS reading. The screen shows approximate GPS accuracy and, for duties with a site boundary, the distance to the site center and how the reading compares with the boundary. **View site map** opens Google Maps on Android or displays the map in the browser when configured. Browser directions use your checked position. If the map is unavailable, use the address under **Site details** and follow the selected punch method's rules.
 
 **A good location preview is not attendance.** A GPS punch requests a **new** reading and waits for the server's decision. QR also needs site GPS or the configured network; Office Wi-Fi uses the public IP seen by HRMS and does not require an invented GPS position. Do not walk away just because Check my location looked good; wait for the selected method's server confirmation.
 

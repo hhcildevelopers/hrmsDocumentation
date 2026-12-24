@@ -32,7 +32,7 @@ If **Allow tracking permissions** appears, follow the prompt or allow precise lo
 
 ### Field Portal in a browser
 
-Keep the page open and visible while on duty and allow location for the official site. The browser samples at the site's reporting interval, usually **5–20 minutes**. It pauses when the page is hidden or the phone is locked, then checks the open duty when the page is visible again. **Last point** shows the last accepted upload.
+Keep the page open and visible while on duty and allow location for the official site. The browser samples at the site's reporting interval, usually **5–20 minutes**. It pauses when the page is hidden or the phone is locked, then checks the open duty when the page is visible again. The Field Portal shows a warning if location or route sync needs attention. To verify the latest report, ask HR to check **Last observed** in **Duty tracking**.
 
 ### Connection loss and duty closure
 
